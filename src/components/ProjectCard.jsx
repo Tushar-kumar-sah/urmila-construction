@@ -1,0 +1,175 @@
+import React from 'react';
+import {
+  MapPin,
+  ArrowUpRight,
+  MessageCircle,
+  CalendarCheck,
+  Phone,
+  Award,
+  Building2,
+  Clock,
+} from 'lucide-react';
+import { COMPANY_INFO } from '../data/siteData';
+
+const STATUS_BADGE_STYLES = {
+  Ongoing: {
+    pill: 'bg-amber-50 text-amber-900 border-amber-200',
+    dot: 'bg-amber-500',
+  },
+  Completed: {
+    pill: 'bg-emerald-50 text-emerald-900 border-emerald-200',
+    dot: 'bg-emerald-600',
+  },
+  Upcoming: {
+    pill: 'bg-[#FBF5EA] text-[#7A5117] border-[#E6CA9B]',
+    dot: 'bg-[#C4924A]',
+  },
+};
+
+export default function ProjectCard({
+  project,
+  onViewDetails,
+  onDirectMessage,
+  onBookVisit,
+}) {
+  const badgeStyle = STATUS_BADGE_STYLES[project.category] || STATUS_BADGE_STYLES.Ongoing;
+
+  return (
+    <article className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-[#E8E1D5] flex flex-col h-full group">
+      {/* Project Architectural Image + Purti-Inspired Ribbon */}
+      <div className="relative aspect-[4/3] overflow-hidden bg-[#EFEAE0]">
+        <img
+          src={project.image}
+          alt={`${project.name} — ${project.category} residential project at ${project.location}`}
+          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          loading="lazy"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-black/65 via-transparent to-black/30 pointer-events-none"
+          aria-hidden="true"
+        />
+
+        {/* Top-Left Vertical Ribbon Banner (Signature Reference Style) */}
+        <div className="absolute top-0 left-4 right-28 flex items-start gap-2.5 pointer-events-none">
+          <div className="bg-white text-[#C4924A] px-2 pt-2.5 pb-3 rounded-b-md shadow-md shrink-0">
+            <Award className="w-4 h-4" />
+          </div>
+          <p className="pt-2.5 text-[11px] sm:text-xs font-medium text-white leading-snug drop-shadow-sm line-clamp-2">
+            {project.ribbonText}
+          </p>
+        </div>
+
+        {/* Top-Right Status Category Pill */}
+        <span
+          className={`absolute top-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border shadow-xs ${badgeStyle.pill}`}
+        >
+          <span className={`w-1.5 h-1.5 rounded-full ${badgeStyle.dot}`} />
+          {project.category}
+        </span>
+
+        {/* Bottom-Left Configuration Chip */}
+        <div className="absolute bottom-3 left-3">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#16110B]/90 text-white text-xs font-medium shadow-xs">
+            <Building2 className="w-3.5 h-3.5 text-[#DFB678]" />
+            {project.configurations}
+          </span>
+        </div>
+      </div>
+
+      {/* Middle Card Body */}
+      <div className="p-5 flex-1 flex flex-col">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <h3 className="font-serif text-xl font-bold text-[#1E1A18] leading-snug">
+              {project.name}
+            </h3>
+            <p className="mt-1 inline-flex items-start gap-1.5 text-xs text-[#5C544E] leading-relaxed">
+              <MapPin className="w-3.5 h-3.5 text-[#6B2D2B] shrink-0 mt-0.5" />
+              <span>{project.location}</span>
+            </p>
+          </div>
+        </div>
+
+        <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-2">
+          {project.summary}
+        </p>
+
+        {/* Key Meta Grid */}
+        <div className="mt-4 pt-3.5 border-t border-[#F0EAE0] grid grid-cols-2 gap-3 text-xs">
+          <div>
+            <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
+              Area / Scale
+            </span>
+            <span className="mt-0.5 block font-semibold text-[#1E1A18]">
+              {project.area}
+            </span>
+          </div>
+          <div>
+            <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
+              {project.category === 'Completed' ? 'Handover' : 'Target Possession'}
+            </span>
+            <span className="mt-0.5 inline-flex items-center gap-1 font-semibold text-[#1E1A18]">
+              <Clock className="w-3 h-3 text-[#C4924A]" />
+              {project.possession}
+            </span>
+          </div>
+        </div>
+
+        <div className="mt-3 flex items-center justify-between text-xs pt-2">
+          <span className="font-semibold text-[#6B2D2B]">{project.price}</span>
+          <span className="text-[#6B625B] font-medium">{project.statusLabel}</span>
+        </div>
+      </div>
+
+      {/* Bottom Cream Action Strip: Details + Direct Message + Primary CTA */}
+      <div className="bg-[#F8F6F1] border-t border-[#E8E1D5] p-4 mt-auto space-y-3">
+        <div className="flex items-center justify-between gap-2 text-xs">
+          <button
+            type="button"
+            onClick={() => onViewDetails(project)}
+            className="inline-flex items-center gap-1 font-semibold text-[#1E1A18] hover:text-[#6B2D2B] transition-colors cursor-pointer"
+          >
+            <ArrowUpRight className="w-3.5 h-3.5 text-[#6B2D2B]" />
+            <span>View Project Details</span>
+          </button>
+
+          <a
+            href={COMPANY_INFO.phoneHref}
+            className="inline-flex items-center gap-1 font-semibold text-[#6B2D2B] hover:text-[#C4924A] transition-colors"
+            title={`Call ${COMPANY_INFO.phoneDisplay} regarding ${project.name}`}
+          >
+            <Phone className="w-3 h-3" />
+            <span>Call Desk</span>
+          </a>
+        </div>
+
+        {/* Dedicated Per-Project Direct Message & Call-To-Action Buttons */}
+        <div className="grid grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={() => onDirectMessage(project)}
+            className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg border border-[#6B2D2B] bg-white hover:bg-[#6B2D2B] text-[#6B2D2B] hover:text-white text-xs font-bold tracking-wide transition-colors cursor-pointer"
+          >
+            <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+            <span>Direct Message</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => onBookVisit(project)}
+            className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-[#6B2D2B] hover:bg-[#542120] text-white text-xs font-bold tracking-wide transition-colors shadow-xs cursor-pointer"
+          >
+            <CalendarCheck className="w-3.5 h-3.5 text-[#DFB678] shrink-0" />
+            <span>
+              {project.category === 'Completed'
+                ? 'Enquire Now'
+                : project.category === 'Upcoming'
+                  ? 'Register CTA'
+                  : 'Book Visit'}
+            </span>
+          </button>
+        </div>
+      </div>
+    </article>
+  );
+}
