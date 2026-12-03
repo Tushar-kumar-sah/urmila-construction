@@ -37,7 +37,7 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
 
   return (
     <>
-      <footer className="bg-espresso-gradient bg-chevron-lines text-white pt-14 sm:pt-16 pb-24 md:pb-20">
+      <footer className="bg-espresso-gradient bg-chevron-lines text-white pt-14 sm:pt-16 pb-24 md:pb-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Top Brand & Quality Pillars Row (Matches Purti Footer Structure) */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-10 border-b border-white/10">
@@ -137,7 +137,7 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
           </div>
 
           {/* Bottom Copyright Row */}
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55 md:pr-44">
+          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55 md:pr-14">
             <p>© {new Date().getFullYear()} {COMPANY_INFO.name}. All Rights Reserved.</p>
             <p className="italic font-serif text-[#DFB678]/90">
               “{COMPANY_INFO.tagline}”
@@ -146,20 +146,9 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
         </div>
       </footer>
 
-      {/* Desktop Floating WhatsApp & Scroll-To-Top Buttons */}
-      <div className="hidden md:flex fixed bottom-6 right-6 z-30 items-center gap-3">
-        <a
-          href={getWhatsAppUrl()}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Message Urmila Constructions on WhatsApp"
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-bold shadow-lg transition-transform hover:-translate-y-0.5"
-        >
-          <MessageCircle className="w-4 h-4" />
-          <span>WhatsApp Us</span>
-        </a>
-
-        {showScrollTop && (
+      {/* Desktop Scroll-To-Top Button (tucked unobtrusively in corner) */}
+      {showScrollTop && (
+        <div className="hidden md:block fixed bottom-4 right-4 z-30">
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
@@ -168,8 +157,8 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
           >
             <ChevronUp className="w-5 h-5" />
           </button>
-        )}
-      </div>
+        </div>
+      )}
 
       {/* Mobile Bottom Conversion Dock */}
       <div className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-[#16110B]/95 backdrop-blur-md border-t border-white/15 px-3 py-2 grid grid-cols-3 gap-2 shadow-2xl">

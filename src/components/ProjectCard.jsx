@@ -37,43 +37,45 @@ export default function ProjectCard({
   const photoCount = project.gallery?.length || 1;
 
   return (
-    <article className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-[#E8E1D5] flex flex-col h-full group">
-      {/* Project Image + Ribbon */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#EFEAE0]">
+    <article className="w-full bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-[#E8E1D5] flex flex-col h-full group">
+      {/* Top Card Header Bar — sits cleanly ABOVE image with zero photo overlap */}
+      <div className="px-4 py-3 bg-[#FAF8F4] border-b border-[#EFEAE0] flex items-center justify-between gap-2.5">
+        <div className="flex items-center gap-2 min-w-0 flex-1">
+          <span className="w-6 h-6 rounded bg-[#6B2D2B] text-[#DFB678] flex items-center justify-center shrink-0">
+            <Award className="w-3.5 h-3.5" />
+          </span>
+          <span className="text-xs font-semibold text-[#1E1A18] truncate">
+            {project.ribbonText}
+          </span>
+        </div>
+
+        <span
+          className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider border shrink-0 ${badgeStyle.pill}`}
+        >
+          <span className={`w-1.5 h-1.5 rounded-full ${badgeStyle.dot}`} />
+          {project.category}
+        </span>
+      </div>
+
+      {/* Unobstructed Project Image — zero overlapping chips over building/signboards */}
+      <div
+        onClick={() => onViewDetails(project)}
+        className="relative aspect-[4/3] overflow-hidden bg-[#EFEAE0] cursor-pointer"
+      >
         <img
           src={project.image}
           alt={`${project.name} — ${project.category} project at ${project.location}`}
           className={`w-full h-full object-cover ${project.imagePosition || 'object-center'} transition-transform duration-500 group-hover:scale-105`}
           loading="lazy"
         />
-        <div
-          className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/15 to-black/45 pointer-events-none"
-          aria-hidden="true"
-        />
+      </div>
 
-        {/* Aligned Top Bar: Location Ribbon + Status Pill */}
-        <div className="absolute top-0 inset-x-0 px-3.5 pt-3 pb-6 flex items-center justify-between gap-2.5 pointer-events-none">
-          <div className="flex items-center gap-2 min-w-0 flex-1">
-            <span className="w-7 h-7 rounded-md bg-white text-[#C4924A] flex items-center justify-center shadow-sm shrink-0">
-              <Award className="w-4 h-4" />
-            </span>
-            <span className="text-[11px] sm:text-xs font-semibold text-white truncate drop-shadow-sm">
-              {project.ribbonText}
-            </span>
-          </div>
-
-          <span
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border shadow-xs shrink-0 ${badgeStyle.pill}`}
-          >
-            <span className={`w-1.5 h-1.5 rounded-full ${badgeStyle.dot}`} />
-            {project.category}
-          </span>
-        </div>
-
-        {/* Bottom Chips */}
-        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#16110B]/90 text-white text-xs font-medium shadow-xs truncate">
-            <Building2 className="w-3.5 h-3.5 text-[#DFB678] shrink-0" />
+      {/* Card Body */}
+      <div className="p-5 flex-1 flex flex-col">
+        {/* Configuration & Photo Gallery Count Row */}
+        <div className="flex items-center justify-between gap-2 pb-3 mb-3 border-b border-[#F2EDE4]">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#6B2D2B] truncate">
+            <Building2 className="w-3.5 h-3.5 text-[#C4924A] shrink-0" />
             <span className="truncate">{project.configurations}</span>
           </span>
 
@@ -81,7 +83,7 @@ export default function ProjectCard({
             <button
               type="button"
               onClick={() => onViewDetails(project)}
-              className="inline-flex items-center gap-1 px-2 py-1 rounded bg-[#16110B]/90 hover:bg-[#6B2D2B] text-[#DFB678] text-[11px] font-semibold shrink-0 cursor-pointer transition-colors"
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#FAF8F4] border border-[#E2D8C7] hover:border-[#6B2D2B] text-[#6B2D2B] text-[11px] font-bold shrink-0 cursor-pointer transition-colors"
               title="View all project photos"
             >
               <Images className="w-3 h-3" />
@@ -89,11 +91,9 @@ export default function ProjectCard({
             </button>
           )}
         </div>
-      </div>
 
-      {/* Middle Card Body */}
-      <div className="p-5 flex-1 flex flex-col">
-        <div className="md:min-h-[76px]">
+        {/* Title & Address */}
+        <div className="md:min-h-[82px]">
           <h3 className="font-serif text-xl font-bold text-[#1E1A18] leading-snug">
             {project.name}
           </h3>
@@ -103,11 +103,12 @@ export default function ProjectCard({
           </p>
         </div>
 
+        {/* Summary */}
         <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-3 md:min-h-[68px]">
           {project.summary}
         </p>
 
-        {/* Key Meta Grid */}
+        {/* Key Meta Grid & Status Row */}
         <div className="mt-auto pt-4">
           <div className="pt-3.5 border-t border-[#F0EAE0] grid grid-cols-2 gap-3 text-xs">
             <div>
