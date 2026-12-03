@@ -1,23 +1,25 @@
 import heroBanner from '../assets/images/hero-banner.jpg';
 import founderSandeep from '../assets/images/founder-sandeep.jpg';
 import qualityInterior from '../assets/images/quality-interior.jpg';
-import projectEnclave from '../assets/images/project-enclave.jpg';
-import projectGreencrest from '../assets/images/project-greencrest.jpg';
-import projectResidency from '../assets/images/project-residency.jpg';
-import projectHeritage from '../assets/images/project-heritage.jpg';
-import projectHorizon from '../assets/images/project-horizon.jpg';
-import projectGardenia from '../assets/images/project-gardenia.jpg';
+
+import missionpally1 from '../assets/images/missionpally-1.jpg';
+import missionpally2 from '../assets/images/missionpally-2.jpg';
+import sunview1 from '../assets/images/sunview-1.jpg';
+import sunview2 from '../assets/images/sunview-2.jpg';
+import pramila1 from '../assets/images/pramila-1.jpg';
+import pramila2 from '../assets/images/pramila-2.jpg';
+import sandhyaMahesh from '../assets/images/sandhya-mahesh.jpg';
+import upcomingKhirishtala from '../assets/images/upcoming-khirishtala.jpg';
 
 export const COMPANY_INFO = {
   name: 'Urmila Constructions',
   shortName: 'UC',
   tagline: 'Believe in Quality & Consistency',
   founderName: 'Sandeep Kanu',
-  founderRole: 'Founder & Managing Director',
+  founderRole: 'Founder',
   phoneDisplay: '+91 87770 66045',
   phoneRaw: '8777066045',
   phoneHref: 'tel:+918777066045',
-  email: 'info@urmilaconstructions.in',
   addressLine1: 'Sonarpur, H.C. Sarani',
   addressLine2: 'South 24 Parganas, Kolkata - 700 150',
   fullAddress: 'Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150',
@@ -28,327 +30,252 @@ export const COMPANY_INFO = {
 
 export function getWhatsAppUrl(message) {
   const defaultMsg =
-    'Hello Urmila Constructions, I would like to know more about your residential projects in Sonarpur, Kolkata.';
+    'Hello Urmila Constructions, I would like to enquire about your residential projects in Sonarpur, Kolkata.';
   const encoded = encodeURIComponent(message || defaultMsg);
   return `https://wa.me/91${COMPANY_INFO.phoneRaw}?text=${encoded}`;
 }
-
-export const HERO_DATA = {
-  headline:
-    'Experience enduring comfort with Urmila Constructions, crafted homes built on quality & consistency.',
-  subcopy:
-    'Thoughtfully engineered residential sanctuaries across Sonarpur & South Kolkata — designed for natural light, lasting structure, and peace of mind.',
-  primaryCta: 'Explore Projects',
-  secondaryCta: 'Book a Site Visit',
-  bannerImage: heroBanner,
-  stats: [
-    { value: '12 +', label: 'Years of Experience' },
-    { value: '14 +', label: 'Projects Delivered' },
-    { value: '450 +', label: 'Happy Families' },
-  ],
-};
-
-export const FOUNDER_DATA = {
-  name: 'Sandeep Kanu',
-  title: 'Founder & Principal Builder',
-  image: founderSandeep,
-  experienceYears: '12+ Years',
-  projectsDeliveredCount: '14+ Residential Landmarks',
-  totalAreaDelivered: '1.85 Lakh+ Sq. Ft.',
-  familiesHoused: '450+ Families',
-  quote:
-    'A home is a family’s most cherished milestone. Every brick, beam, and handover date at Urmila Constructions carries our personal commitment to quality and consistency.',
-  bio:
-    'Headquartered at H.C. Sarani in Sonarpur, Kolkata, Sandeep Kanu founded Urmila Constructions with a clear principle: deliver transparent, structurally resilient, and thoughtfully planned homes at honest value. Over a decade of hands-on site supervision and engineering discipline has earned the trust of hundreds of families across South 24 Parganas and South Kolkata.',
-  experienceHighlights: [
-    {
-      metric: '12+ Years',
-      title: 'Hands-On Construction Legacy',
-      detail: 'Over a decade of residential, boutique apartment, and mixed-use development across Sonarpur, Rajpur & South Kolkata.',
-    },
-    {
-      metric: '14+ Projects',
-      title: 'Successfully Delivered',
-      detail: 'Consistent track record of completed G+3, G+4 & G+5 residences with clear titles, mutation support & occupied communities.',
-    },
-    {
-      metric: '1.85L+ Sq. Ft.',
-      title: 'Quality Living Spaces Built',
-      detail: 'Engineered with earthquake-resistant RCC frames, branded sanitaryware, and Vastu-conscious ventilation.',
-    },
-    {
-      metric: '100%',
-      title: 'On-Time & Legal Clarity',
-      detail: 'Transparent documentation, approved municipal sanctions, and direct founder accountability from booking to key handover.',
-    },
-  ],
-  deliveredMilestones: [
-    {
-      year: '2024',
-      name: 'Urmila Residency, Subhashgram',
-      summary: '24 boutique 2 & 3 BHK residences delivered ahead of festive schedule with covered stilt parking.',
-    },
-    {
-      year: '2022',
-      name: 'Urmila Heritage Villa, Rajpur',
-      summary: '18 residential apartments & ground retail bays — fully occupied community with 24×7 power backup.',
-    },
-    {
-      year: '2020',
-      name: 'Urmila Ananda Bhavan, H.C. Sarani',
-      summary: '16 spacious family homes steps away from Sonarpur Junction & daily conveniences.',
-    },
-    {
-      year: '2017',
-      name: 'Urmila Shanti Niketan, Kamalgazi',
-      summary: '12 sunlit corner apartments engineered for cross-ventilation and long-term structural durability.',
-    },
-  ],
-};
 
 export const PROJECT_STATUSES = ['All', 'Ongoing', 'Completed', 'Upcoming'];
 
 export const PROJECTS = [
   {
-    id: 'urmila-enclave',
-    name: 'Urmila Enclave',
+    id: 'missionpally-ongoing',
+    name: 'Missionpally Project',
     category: 'Ongoing',
     statusLabel: 'Under Construction',
-    ribbonText: 'Prime H.C. Sarani Flagship Address',
-    location: 'H.C. Sarani, Sonarpur, Kolkata - 700 150',
-    price: 'Starting from ₹39.5 Lakhs',
-    configurations: '2 & 3 BHK Boutique Flats',
-    area: '920 – 1,340 Sq. Ft.',
-    floors: 'G + 4 Elevation',
-    totalUnits: '16 Exclusive Units',
-    possession: 'December 2026',
-    image: projectEnclave,
+    ribbonText: 'Opp. Sarada Vidyapith School',
+    location: 'Missionpally, Opp. Sarada Vidyapith School, Sonarpur, Kolkata - 700 150',
+    price: 'Enquire for Flat Availability & Pricing',
+    configurations: 'G + 4 Residential Building',
+    elevation: 'G + 4 RCC Structure',
+    stage: 'RCC & Brickwork In Progress',
+    image: missionpally1,
+    gallery: [missionpally1, missionpally2],
     summary:
-      'Located right along the serene H.C. Sarani corridor in Sonarpur, Urmila Enclave blends warm stone-textured elevation with airy glass balconies, gated security, and rapid access to Sonarpur Station and EM Bypass.',
+      'Active ongoing residential construction project at Missionpally, situated directly opposite Sarada Vidyapith School in Sonarpur. Built with solid RCC framing, brickwork masonry, and a covered ground-floor stilt area.',
     specifications: [
-      'Earthquake-resistant RCC framed structure with Fe550D TMT bars',
-      'Double-charged vitrified tile flooring across living, dining & bedrooms',
-      'Granite kitchen platform with stainless steel sink & glazed wall dado',
-      'Branded modular switches, concealed copper wiring & AC points in all rooms',
-      '6-passenger automatic elevator & 24×7 DG backup for common zones',
+      'G + 4 multi-storied RCC framed residential structure',
+      'Brick masonry walls and structural column-beam reinforcement',
+      'Covered ground-level stilt floor layout',
+      'Prime location opposite Sarada Vidyapith School, Missionpally',
+    ],
+    amenities: [
+      'Opposite Sarada Vidyapith School',
+      'Ground Stilt Layout',
+      'Missionpally Residential Zone',
+      'Direct Builder Enquiry',
+    ],
+  },
+  {
+    id: 'sunview-apartment',
+    name: 'Sunview Apartment',
+    category: 'Completed',
+    statusLabel: 'Completed • Delivered',
+    ribbonText: '385, R.K. Pally • Delivered',
+    location: '385, R.K. Pally, Sonarpur, Kolkata - 700 150',
+    price: 'Completed Residential Project',
+    configurations: 'G + 4 Residential Apartment',
+    elevation: 'G + 4 Elevation',
+    stage: 'Completed & Occupied',
+    image: sunview1,
+    imagePosition: 'object-[center_65%]',
+    gallery: [sunview1, sunview2],
+    summary:
+      'Completed residential apartment developed by Urmila Constructions at 385, R.K. Pally, Kolkata - 700 150. Features covered ground-level parking, front balconies with safety grilles, and distinctive textured stone-and-brick facade detailing.',
+    specifications: [
+      'Completed G + 4 residential apartment block',
+      'Covered ground stilt parking with gated boundary entrance',
+      'Textured exterior wall cladding and brick-finish elevation bands',
+      'Occupied family apartments at 385, R.K. Pally, Kolkata - 700 150',
     ],
     amenities: [
       'Covered Stilt Parking',
-      '24×7 CCTV & Security Cabin',
-      'Automatic Passenger Lift',
-      'Rainwater Harvesting',
-      'Vastu-Compliant Layouts',
-      'Rooftop Sit-Out Deck',
+      'Gated Entrance',
+      'Occupied Community',
+      '385, R.K. Pally Address',
     ],
   },
   {
-    id: 'urmila-green-crest',
-    name: 'Urmila Green Crest',
-    category: 'Ongoing',
-    statusLabel: 'Under Construction',
-    ribbonText: 'Signature Rooftop Garden Living',
-    location: 'Kamalgazi – Sonarpur Link Road, South 24 Parganas',
-    price: 'Starting from ₹44 Lakhs',
-    configurations: '2 & 3 BHK + Terrace Garden',
-    area: '985 – 1,420 Sq. Ft.',
-    floors: 'G + 5 Elevation',
-    totalUnits: '20 Spacious Residences',
-    possession: 'March 2027',
-    image: projectGreencrest,
-    summary:
-      'Designed around fresh air and natural daylight, Urmila Green Crest features a landscaped pergola rooftop lounge, wide cantilevered balconies, and swift connectivity to Shahid Khudiram Metro & Kamalgazi Crossing.',
-    specifications: [
-      'Weather-shield exterior acrylic emulsion with champagne-gold architectural trims',
-      'Anti-skid ceramic tiles in balconies and modern sanitaryware (Jaquar / Hindware)',
-      'Flush laminated main door with biometric-ready mortise lock provision',
-      'Overhead & underground deep tube-well water supply with filtration',
-      'Dedicated EV charging point readiness in stilt parking bays',
-    ],
-    amenities: [
-      'Pergola Terrace Garden',
-      'EV Charging Readiness',
-      'Paved Landscaped Driveway',
-      'Intercom & CCTV Access',
-      'Power Backup Generator',
-      'Community Multi-Use Hall',
-    ],
-  },
-  {
-    id: 'urmila-residency',
-    name: 'Urmila Residency',
+    id: 'pramila-apartment',
+    name: 'Pramila Apartment',
     category: 'Completed',
-    statusLabel: 'Delivered • 100% Occupied',
-    ribbonText: '100% On-Time Handover 2024',
-    location: 'Subhashgram, Sonarpur, Kolkata - 700 147',
-    price: 'Delivered & Occupied (2024)',
-    configurations: '2 & 3 BHK Family Homes',
-    area: '880 – 1,260 Sq. Ft.',
-    floors: 'G + 3 Boutique Block',
-    totalUnits: '18 Happy Families',
-    possession: 'Handed Over (2024)',
-    image: projectResidency,
+    statusLabel: 'Completed • Delivered',
+    ribbonText: '252, R.K. Pally • Delivered',
+    location: '252, R.K. Pally, Sonarpur, Kolkata - 700 150',
+    price: 'Completed Residential Project',
+    configurations: 'G + 4 Residential Apartment',
+    elevation: 'G + 4 Elevation',
+    stage: 'Completed & Occupied',
+    image: pramila1,
+    imagePosition: 'object-[center_58%]',
+    gallery: [pramila1, pramila2],
     summary:
-      'A flourishing, fully occupied residential address in Subhashgram delivered right on commitment. Residents enjoy quiet tree-lined surroundings, dedicated covered parking, and effortless daily commute to Sonarpur & Garia.',
+      'Completed residential apartment by Urmila Constructions at 252, R.K. Pally, Kolkata - 700 150. Showcases brick-tile architectural cladding, wide glazed window bays, a rooftop terrace pergola, and covered stilt parking.',
     specifications: [
-      'Delivered with Completion Certificate (CC) & complete mutation assistance',
-      'Weather-tested exterior terracotta & ivory architectural finish',
-      '3-side open cross-ventilation orientation for every apartment',
-      'Heavy-duty UPVC / anodized sliding windows with mosquito mesh track',
-      'Dedicated security desk & paved interlocking courtyard',
+      'Completed G + 4 residential building at 252, R.K. Pally',
+      'Full brick-cladding front elevation with rooftop terrace railing',
+      'Gated covered ground-floor stilt car & two-wheeler parking',
+      'Wide aluminum-framed glazed windows across upper residential floors',
     ],
     amenities: [
-      '100% Clear Legal Title',
-      'Covered Car & Two-Wheeler Parking',
-      '24×7 Security Guard Desk',
-      'Automatic Elevator',
-      'Submersible & Municipal Water',
-      'Active Residents Association',
+      'Covered Stilt Parking',
+      'Rooftop Pergola Terrace',
+      'Gated Security Boundary',
+      '252, R.K. Pally Address',
     ],
   },
   {
-    id: 'urmila-heritage-villa',
-    name: 'Urmila Heritage Villa',
+    id: 'sandhya-mahesh-apartment',
+    name: 'Sandhya - Mahesh Apartment',
     category: 'Completed',
-    statusLabel: 'Delivered • Landmark Asset',
-    ribbonText: 'Delivered Mixed-Use Milestone',
-    location: 'Rajpur – Sonarpur Main Road, Kolkata - 700 149',
-    price: 'Delivered & Occupied (2022)',
-    configurations: '2 & 3 BHK + Ground Retail Bays',
-    area: '950 – 1,380 Sq. Ft.',
-    floors: 'G + 3 Mixed-Use',
-    totalUnits: '14 Homes + 4 Retail Shops',
-    possession: 'Handed Over (2022)',
-    image: projectHeritage,
+    statusLabel: 'Completed • Delivered',
+    ribbonText: 'R.K. Pally • Mixed-Use',
+    location: 'R.K. Pally, Sonarpur, Kolkata - 700 150',
+    price: 'Completed Residential & Commercial',
+    configurations: 'G + 4 Residential & Ground Shops',
+    elevation: 'G + 4 Mixed-Use Block',
+    stage: 'Completed & Occupied',
+    image: sandhyaMahesh,
+    gallery: [sandhyaMahesh],
     summary:
-      'Combining classic South Kolkata architectural cornices with modern engineering, Urmila Heritage Villa stands on Rajpur Main Road—housing thriving ground-floor retail storefronts and serene family residences above.',
+      'Completed residential-cum-commercial building constructed by Urmila Constructions at R.K. Pally, Kolkata - 700 150, integrating active ground-floor retail shops with three upper residential floors and rooftop terrace.',
     specifications: [
-      'Classical heritage-inspired cornice mouldings & mahogany exterior accents',
-      'Independent residential elevator lobby separate from retail access',
-      'Concealed plumbing with branded CP fittings & solar-ready roof ducting',
-      'High-strength M25 concrete grade structural framework',
-      'Wide ornamental iron-and-glass balconies overlooking greenery',
+      'Completed G + 4 mixed-use building in R.K. Pally, Kolkata - 700 150',
+      'Ground-floor commercial storefront bays with direct road frontage',
+      'Three upper residential floors with recessed balconies',
+      'Stone-cladding lower podium and weather-resistant upper exterior finish',
     ],
     amenities: [
-      'Main Road Commercial Frontage',
-      'Separate Residential Lobby',
-      'Power Backup System',
-      'CCTV Perimeter Monitoring',
-      '24×7 Water Supply',
-      'Zero Maintenance Surprises',
+      'Ground Commercial Frontage',
+      'Recessed Residential Balconies',
+      'Rooftop Terrace Access',
+      'R.K. Pally Main Neighborhood',
     ],
   },
   {
-    id: 'urmila-horizon',
-    name: 'Urmila Horizon',
+    id: 'khirishtala-upcoming',
+    name: 'Sonarpur Khirishtala Project',
     category: 'Upcoming',
-    statusLabel: 'Upcoming • Pre-Launch',
-    ribbonText: 'Pre-Launch Priority Bookings',
-    location: 'Near Sonarpur Junction & EM Bypass Link, Kolkata',
-    price: 'Pre-Launch Offer — Request Pricing',
-    configurations: '2, 3 & Penthouse Residences',
-    area: '1,020 – 1,680 Sq. Ft.',
-    floors: 'G + 6 Signature Tower',
-    totalUnits: '24 Luxury Apartments',
-    possession: 'Targeted Late 2028',
-    image: projectHorizon,
+    statusLabel: 'Upcoming Project',
+    ribbonText: 'Opp. Sonarpur Municipality',
+    location: 'Sonarpur Khirishtala, Opp. Sonarpur Municipality, Kolkata - 700 150',
+    price: 'Upcoming Launch — Register Interest',
+    configurations: 'Upcoming Residential Project',
+    elevation: 'Concept Visualization',
+    stage: 'Upcoming Development',
+    image: upcomingKhirishtala,
+    gallery: [upcomingKhirishtala],
     summary:
-      'Our most ambitious upcoming landmark near the EM Bypass Southern Extension—featuring a double-height glass arrival lobby, tranquil water-court landscaping, and expansive skyline balconies crafted for modern urban families.',
+      'Upcoming residential apartment project located at Sonarpur Khirishtala, directly opposite Sonarpur Municipality. Contact Urmila Constructions or send a direct message to receive launch updates, floor plans, and booking information.',
     specifications: [
-      'Double-height designer entrance lounge with reception concierge desk',
-      'Refined champagne-gold facade bands with acoustic-insulated glazing',
-      'Smart-home compatible distribution boards & video door phone readiness',
-      'Dual-staircase & twin automatic lift core with fire-safety compliance',
-      'Landscaped reflecting pool courtyard & senior citizen seating pergola',
+      'Prime municipal road location at Sonarpur Khirishtala',
+      'Directly opposite Sonarpur Municipality landmark',
+      'Planned covered ground parking & balcony-equipped residences',
+      'Early enquiry & site-briefing registration now open',
     ],
     amenities: [
-      'Double-Height Arrival Lobby',
-      'Reflecting Pool Courtyard',
-      'Indoor Fitness & Yoga Zone',
-      'Twin High-Speed Lifts',
-      'Visitor Parking Bays',
-      'Rooftop Sky Lounge',
-    ],
-  },
-  {
-    id: 'urmila-gardenia',
-    name: 'Urmila Gardenia',
-    category: 'Upcoming',
-    statusLabel: 'Upcoming • Register Interest',
-    ribbonText: 'Lush Green Lifestyle Enclave',
-    location: 'Baruipur – Sonarpur Growth Corridor, South 24 Parganas',
-    price: 'Register for Early-Bird Price',
-    configurations: '2 & 3 BHK Garden-Facing Flats',
-    area: '890 – 1,290 Sq. Ft.',
-    floors: 'G + 4 Twin Blocks',
-    totalUnits: '28 Garden Homes',
-    possession: 'Targeted Mid 2028',
-    image: projectGardenia,
-    summary:
-      'Conceived as a green low-density community along the rapidly appreciating Sonarpur–Baruipur corridor, Urmila Gardenia pairs flower-draped balconies, a central landscaped promenade, and accessible family pricing.',
-    specifications: [
-      'Built-in balcony planter troughs & wide sliding patio doors',
-      'Low-VOC eco-friendly interior paints & daylight-maximized floor plans',
-      'Dedicated children’s safe play zone away from vehicular driveway',
-      'Solar lighting across common pathways, boundary wall & terrace',
-      'Approved bank-loan eligibility planning with leading public & private banks',
-    ],
-    amenities: [
-      'Central Landscaped Walkway',
-      'Kids Play Courtyard',
-      'Terrace Pergola Decks',
-      'Solar Common Lighting',
-      'Rainwater Harvesting Pit',
-      '24×7 Gated Security',
+      'Opp. Sonarpur Municipality',
+      'Central Khirishtala Connectivity',
+      'Planned Covered Parking',
+      'Early Registration Open',
     ],
   },
 ];
+
+const ongoingCount = PROJECTS.filter((p) => p.category === 'Ongoing').length;
+const completedCount = PROJECTS.filter((p) => p.category === 'Completed').length;
+const upcomingCount = PROJECTS.filter((p) => p.category === 'Upcoming').length;
+
+export const HERO_DATA = {
+  headline:
+    'Building Trusted Homes in Sonarpur with Quality & Consistency.',
+  subcopy:
+    'From completed residences across R.K. Pally to active construction at Missionpally and upcoming developments at Khirishtala — crafted with personal accountability by Urmila Constructions.',
+  primaryCta: 'Explore Projects',
+  secondaryCta: 'Book a Site Visit',
+  bannerImage: heroBanner,
+  stats: [
+    { value: `${completedCount}`, label: 'Completed Apartments' },
+    { value: `${ongoingCount}`, label: 'Ongoing Site' },
+    { value: `${upcomingCount}`, label: 'Upcoming Project' },
+  ],
+};
+
+export const FOUNDER_DATA = {
+  name: 'Sandeep Kanu',
+  title: 'Founder, Urmila Constructions',
+  image: founderSandeep,
+  quote:
+    'Every building carrying the Urmila Constructions name is built on one promise: Believe in Quality & Consistency — from the foundation concrete to the final handover.',
+  bio:
+    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings already standing in R.K. Pally, active ongoing work in Missionpally, and a new project planned at Khirishtala opposite Sonarpur Municipality, every home reflects local trust and dependable execution.',
+  experienceHighlights: [
+    {
+      metric: `${completedCount} Delivered`,
+      title: 'Completed Projects in R.K. Pally',
+      detail:
+        'Sunview Apartment (385, R.K. Pally), Pramila Apartment (252, R.K. Pally), and Sandhya - Mahesh Apartment (R.K. Pally) — built and occupied.',
+    },
+    {
+      metric: 'Ongoing Site',
+      title: 'Missionpally, Opp. Sarada Vidyapith',
+      detail:
+        'Active G+4 residential construction with solid RCC column-beam structure and open site inspections for prospective buyers.',
+    },
+    {
+      metric: 'Upcoming',
+      title: 'Khirishtala, Opp. Municipality',
+      detail:
+        'Upcoming project in prime Sonarpur Khirishtala opposite Sonarpur Municipality — early enquiries and site visits open.',
+    },
+    {
+      metric: 'Direct Access',
+      title: 'Founder-Led Supervision',
+      detail:
+        'Direct communication with Sandeep Kanu (+91 87770 66045) for honest project details, site visits, and documentation.',
+    },
+  ],
+  deliveredMilestones: [
+    {
+      tag: '385, R.K. Pally',
+      name: 'Sunview Apartment',
+      summary:
+        'Completed G+4 residential apartment with covered ground stilt parking, gated entry, and textured stone-and-brick facade.',
+    },
+    {
+      tag: '252, R.K. Pally',
+      name: 'Pramila Apartment',
+      summary:
+        'Completed G+4 boutique residence featuring brick-tile cladding, wide window bays, covered stilt parking, and rooftop pergola.',
+    },
+    {
+      tag: 'R.K. Pally',
+      name: 'Sandhya - Mahesh Apartment',
+      summary:
+        'Completed G+4 mixed-use building pairing ground-level retail shops with three upper residential floors.',
+    },
+  ],
+};
 
 export const QUALITY_PILLARS = [
   {
-    id: 'quality-time',
+    id: 'quality-structure',
     badge: 'QUALITY & CONSISTENCY',
-    headline: 'Delivered On Time, Crafted to Last Generations.',
+    headline: 'Solid Structural Execution & Honest Local Presence.',
     description:
-      'Say goodbye to uncertain timelines and hidden compromises. Every Urmila Constructions home undergoes multi-stage structural curing checks, branded material verification, and direct supervision by founder Sandeep Kanu.',
-    highlightStat: 'ALWAYS ON TIME',
-    highlightSub: 'Transparent Milestone Schedule & Handover Integrity',
+      'Every project by Urmila Constructions — from completed apartments in R.K. Pally to active RCC work in Missionpally — is supervised directly by Sandeep Kanu to maintain consistent material standards and neighborhood reliability.',
+    highlightStat: 'SONARPUR, KOLKATA - 700 150',
+    highlightSub: 'Missionpally • R.K. Pally • Khirishtala • H.C. Sarani',
     image: qualityInterior,
   },
   {
-    id: 'craft-finish',
-    badge: 'SUPERIOR SPECIFICATIONS',
-    headline: 'Thoughtful Layouts, Natural Light & Honest Finishes.',
+    id: 'site-transparency',
+    badge: 'OPEN SITE INSPECTIONS',
+    headline: 'Inspect Our Ongoing & Completed Buildings in Person.',
     description:
-      'From earthquake-resilient RCC framing and moisture-protected foundations to rich wood joinery, vitrified flooring, and Vastu-balanced airflow — we build homes we would proudly live in ourselves.',
-    highlightStat: '100% VERIFIED',
-    highlightSub: 'Branded Steel, Cement, Sanitaryware & Clear Titles',
-    image: heroBanner,
-  },
-];
-
-export const TESTIMONIALS = [
-  {
-    id: 1,
-    quote:
-      'From our very first site visit at Sonarpur to receiving our keys, Sandeep ji kept every promise on material quality and handover timing. Our family couldn’t be happier.',
-    author: 'Mr. Subhajit & Mrs. Ananya Chatterjee',
-    project: 'Urmila Residency, Subhashgram',
-    tag: 'Homeowner Since 2024',
-  },
-  {
-    id: 2,
-    quote:
-      'What sets Urmila Constructions apart is complete transparency—zero hidden costs, genuine bank loan support, and solid construction that stays cool and seepage-free even in heavy monsoons.',
-    author: 'Mr. Debashis Banerjee',
-    project: 'Urmila Heritage Villa, Rajpur',
-    tag: 'Homeowner & Retail Partner',
-  },
-  {
-    id: 3,
-    quote:
-      'We booked our 3 BHK at Urmila Enclave after inspecting their previously completed buildings nearby. Seeing the happy residents and clean maintenance gave us instant confidence.',
-    author: 'Mrs. Moumita & Mr. Arindam Dey',
-    project: 'Urmila Enclave, H.C. Sarani',
-    tag: 'Upcoming Resident',
+      'See our finished apartments at 385 & 252 R.K. Pally or tour the ongoing construction site opposite Sarada Vidyapith School in Missionpally before making your decision.',
+    highlightStat: '+91 87770 66045',
+    highlightSub: 'Call or Message Sandeep Kanu Directly for Any Project',
+    image: pramila1,
   },
 ];

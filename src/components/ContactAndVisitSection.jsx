@@ -245,7 +245,7 @@ export default function ContactAndVisitSection({
                   H.C. Sarani, Sonarpur • Pin 700 150
                 </p>
                 <p className="mt-0.5 text-xs text-[#5C544E]">
-                  Minutes from Sonarpur Rly. Junction &amp; Kamalgazi EM Bypass
+                  Accessible to Missionpally, R.K. Pally &amp; Sonarpur Khirishtala
                 </p>
               </div>
               <a
@@ -326,7 +326,7 @@ export default function ContactAndVisitSection({
                         <p>
                           <span className="text-[#6B625B]">Station Pickup Requested:</span>{' '}
                           <strong className="text-[#1E1A18]">
-                            {visitReceipt.pickupNeeded ? 'Yes (Sonarpur / Kamalgazi)' : 'No, Direct Arrival'}
+                            {visitReceipt.pickupNeeded ? 'Yes (Sonarpur Station / H.C. Sarani)' : 'No, Direct Arrival'}
                           </strong>
                         </p>
                       </div>
@@ -359,7 +359,7 @@ export default function ContactAndVisitSection({
                           Schedule Your Guided Property Tour
                         </h3>
                         <p className="text-xs sm:text-sm text-[#5C544E] mt-1">
-                          Inspect construction quality firsthand with site engineers at H.C. Sarani &amp; Sonarpur.
+                          Visit our ongoing site in Missionpally or view completed apartments in R.K. Pally.
                         </p>
                       </div>
 
@@ -378,7 +378,7 @@ export default function ContactAndVisitSection({
                             onChange={(e) =>
                               setVisitForm({ ...visitForm, fullName: e.target.value })
                             }
-                            placeholder="e.g. Subhajit Chatterjee"
+                            placeholder="Enter your full name"
                             className="w-full px-3.5 py-2.5 rounded-lg border border-[#D8CFC0] focus:border-[#6B2D2B] focus:ring-2 focus:ring-[#6B2D2B]/15 outline-none text-sm"
                           />
                           {visitErrors.fullName && (
@@ -510,7 +510,7 @@ export default function ContactAndVisitSection({
                           className="w-4 h-4 accent-[#6B2D2B] rounded"
                         />
                         <span>
-                          Request complimentary pickup coordination from Sonarpur Station / Kamalgazi
+                          Request visit coordination from Sonarpur Station / H.C. Sarani office
                         </span>
                       </label>
 

@@ -36,15 +36,15 @@ export default function ProjectsSection({
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto">
           <p className="text-xs font-bold tracking-[0.22em] uppercase text-[#DFB678]">
-            Portfolio Across South Kolkata &amp; Sonarpur
+            Urmila Constructions • Sonarpur Portfolio
           </p>
           <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold tracking-wide text-white uppercase">
             Our Projects
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#F5EFE6]/90 leading-relaxed">
-            Explore our <strong className="font-semibold text-white">Ongoing</strong> developments,{' '}
-            <strong className="font-semibold text-white">Completed</strong> landmarks, and{' '}
-            <strong className="font-semibold text-white">Upcoming</strong> launches. Every project features instant direct messaging and booking options.
+            Explore our <strong className="font-semibold text-white">Ongoing</strong> construction at Missionpally,{' '}
+            <strong className="font-semibold text-white">Completed</strong> apartments at R.K. Pally, and{' '}
+            <strong className="font-semibold text-white">Upcoming</strong> project at Sonarpur Khirishtala.
           </p>
         </div>
 

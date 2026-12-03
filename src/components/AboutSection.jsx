@@ -17,7 +17,7 @@ export default function AboutSection({ onBookSiteVisit }) {
             </h2>
           </div>
           <p className="text-sm sm:text-base text-[#5C544E] max-w-xl leading-relaxed">
-            Rooted in <span className="font-semibold text-[#1E1A18]">{COMPANY_INFO.fullAddress}</span>, we combine transparent documentation with hands-on civil engineering excellence.
+            Headquartered at <span className="font-semibold text-[#1E1A18]">{COMPANY_INFO.fullAddress}</span>, delivering dependable residential buildings across Sonarpur.
           </p>
         </div>
 
@@ -29,12 +29,12 @@ export default function AboutSection({ onBookSiteVisit }) {
               <div className="aspect-[4/4.6] overflow-hidden">
                 <img
                   src={FOUNDER_DATA.image}
-                  alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.title}, ${COMPANY_INFO.name}`}
+                  alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.title}`}
                   className="w-full h-full object-cover object-top"
                 />
               </div>
 
-              {/* Floating Identity Strip */}
+              {/* Identity Strip */}
               <div className="bg-[#6B2D2B] bg-chevron-lines-subtle text-white p-5 sm:p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
@@ -46,7 +46,7 @@ export default function AboutSection({ onBookSiteVisit }) {
                     </p>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-white/15 border border-[#DFB678]/40 text-xs font-semibold text-[#F8EFE2]">
-                    {FOUNDER_DATA.experienceYears} Exp.
+                    Sonarpur, Kolkata
                   </span>
                 </div>
 
@@ -58,22 +58,22 @@ export default function AboutSection({ onBookSiteVisit }) {
             </div>
           </div>
 
-          {/* Right: Story, Experience Cards & Projects Delivered Details */}
+          {/* Right: Story, Experience Cards & Delivered Projects Track Record */}
           <div className="lg:col-span-7 space-y-8">
             <div>
               <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#6B2D2B]">
                 <MapPin className="w-3.5 h-3.5 text-[#C4924A]" />
-                {COMPANY_INFO.name} • Sonarpur, Kolkata
+                {COMPANY_INFO.name} • Sonarpur, Kolkata - 700 150
               </span>
               <h3 className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text-[#1E1A18] leading-snug">
-                Direct Founder Accountability From Foundation Stone to Handover
+                Direct Founder Accountability From Foundation to Handover
               </h3>
               <p className="mt-3 text-sm sm:text-base text-[#574F49] leading-relaxed">
                 {FOUNDER_DATA.bio}
               </p>
             </div>
 
-            {/* 4 Key Experience & Delivery Metric Cards */}
+            {/* 4 Key Experience & Portfolio Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {FOUNDER_DATA.experienceHighlights.map((item) => (
                 <div
@@ -98,11 +98,11 @@ export default function AboutSection({ onBookSiteVisit }) {
                 <div className="flex items-center gap-2">
                   <Building2 className="w-4 h-4 text-[#DFB678]" />
                   <h4 className="font-serif text-base font-semibold tracking-wide">
-                    Notable Projects Delivered — Track Record
+                    Completed Projects Delivered in R.K. Pally, Sonarpur
                   </h4>
                 </div>
                 <span className="text-[11px] uppercase tracking-wider text-[#DFB678] font-semibold">
-                  {FOUNDER_DATA.totalAreaDelivered} Built
+                  Verified Portfolio
                 </span>
               </div>
 
@@ -113,7 +113,7 @@ export default function AboutSection({ onBookSiteVisit }) {
                     className="p-4 sm:px-5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5 hover:bg-[#FAF8F4] transition-colors"
                   >
                     <span className="inline-flex items-center justify-center self-start sm:self-center px-2.5 py-1 rounded bg-[#F8F6F1] border border-[#E2D8C7] text-xs font-bold text-[#6B2D2B] shrink-0">
-                      {milestone.year}
+                      {milestone.tag}
                     </span>
                     <div className="flex-1">
                       <p className="text-sm font-bold text-[#1E1A18] flex items-center gap-1.5">
@@ -137,7 +137,7 @@ export default function AboutSection({ onBookSiteVisit }) {
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-[#6B2D2B] hover:bg-[#542120] text-white text-sm font-semibold tracking-wide transition-colors shadow-sm cursor-pointer"
               >
                 <CalendarCheck className="w-4 h-4 text-[#DFB678]" />
-                Book a Consultation &amp; Site Visit
+                Book a Site Visit
               </button>
 
               <a

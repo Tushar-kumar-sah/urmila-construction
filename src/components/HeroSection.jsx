@@ -83,10 +83,10 @@ export default function HeroSection({ onExploreProjects, onBookSiteVisit }) {
             <div className="text-white">
               <p className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-[#DFB678] font-semibold">
                 <MapPin className="w-3.5 h-3.5" />
-                Sonarpur • South 24 Parganas • Kolkata - 700 150
+                Sonarpur • Missionpally • R.K. Pally • Khirishtala — Kolkata 700 150
               </p>
               <p className="mt-1 font-serif text-lg sm:text-2xl font-medium">
-                Ongoing, Completed &amp; Upcoming Residences Crafted with Care
+                Ongoing, Completed &amp; Upcoming Projects in Sonarpur
               </p>
             </div>
             <button

@@ -46,11 +46,11 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
             <div className="flex flex-wrap items-center gap-4 text-xs">
               <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/5 border border-white/15">
                 <ShieldCheck className="w-4 h-4 text-[#DFB678]" />
-                <span>Clear Titles &amp; Approved Plans</span>
+                <span>{COMPANY_INFO.tagline}</span>
               </div>
               <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/5 border border-white/15">
                 <Award className="w-4 h-4 text-[#DFB678]" />
-                <span>12+ Years Sonarpur Trust</span>
+                <span>Sonarpur, Kolkata - 700 150</span>
               </div>
             </div>
           </div>
@@ -86,10 +86,10 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
               </p>
               {[
                 { label: 'About Us & Founder', id: 'about' },
-                { label: 'Ongoing Projects', id: 'projects', category: 'Ongoing' },
-                { label: 'Completed Projects', id: 'projects', category: 'Completed' },
-                { label: 'Upcoming Launches', id: 'projects', category: 'Upcoming' },
-                { label: 'Quality & Testimonials', id: 'quality' },
+                { label: 'Ongoing (Missionpally)', id: 'projects', category: 'Ongoing' },
+                { label: 'Completed (R.K. Pally)', id: 'projects', category: 'Completed' },
+                { label: 'Upcoming (Khirishtala)', id: 'projects', category: 'Upcoming' },
+                { label: 'Quality & Consistency', id: 'quality' },
               ].map((link) => (
                 <button
                   key={link.label}

@@ -7,7 +7,8 @@ import {
   Phone,
   Award,
   Building2,
-  Clock,
+  Layers,
+  Images,
 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
 
@@ -33,23 +34,24 @@ export default function ProjectCard({
   onBookVisit,
 }) {
   const badgeStyle = STATUS_BADGE_STYLES[project.category] || STATUS_BADGE_STYLES.Ongoing;
+  const photoCount = project.gallery?.length || 1;
 
   return (
     <article className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-[#E8E1D5] flex flex-col h-full group">
-      {/* Project Architectural Image + Purti-Inspired Ribbon */}
+      {/* Project Image + Ribbon */}
       <div className="relative aspect-[4/3] overflow-hidden bg-[#EFEAE0]">
         <img
           src={project.image}
-          alt={`${project.name} — ${project.category} residential project at ${project.location}`}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          alt={`${project.name} — ${project.category} project at ${project.location}`}
+          className={`w-full h-full object-cover ${project.imagePosition || 'object-center'} transition-transform duration-500 group-hover:scale-105`}
           loading="lazy"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-black/65 via-transparent to-black/30 pointer-events-none"
+          className="absolute inset-0 bg-gradient-to-b from-black/65 via-transparent to-black/35 pointer-events-none"
           aria-hidden="true"
         />
 
-        {/* Top-Left Vertical Ribbon Banner (Signature Reference Style) */}
+        {/* Top-Left Vertical Ribbon Banner */}
         <div className="absolute top-0 left-4 right-28 flex items-start gap-2.5 pointer-events-none">
           <div className="bg-white text-[#C4924A] px-2 pt-2.5 pb-3 rounded-b-md shadow-md shrink-0">
             <Award className="w-4 h-4" />
@@ -67,30 +69,40 @@ export default function ProjectCard({
           {project.category}
         </span>
 
-        {/* Bottom-Left Configuration Chip */}
-        <div className="absolute bottom-3 left-3">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#16110B]/90 text-white text-xs font-medium shadow-xs">
-            <Building2 className="w-3.5 h-3.5 text-[#DFB678]" />
-            {project.configurations}
+        {/* Bottom Chips */}
+        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#16110B]/90 text-white text-xs font-medium shadow-xs truncate">
+            <Building2 className="w-3.5 h-3.5 text-[#DFB678] shrink-0" />
+            <span className="truncate">{project.configurations}</span>
           </span>
+
+          {photoCount > 1 && (
+            <button
+              type="button"
+              onClick={() => onViewDetails(project)}
+              className="inline-flex items-center gap-1 px-2 py-1 rounded bg-[#16110B]/90 hover:bg-[#6B2D2B] text-[#DFB678] text-[11px] font-semibold shrink-0 cursor-pointer transition-colors"
+              title="View all project photos"
+            >
+              <Images className="w-3 h-3" />
+              <span>{photoCount} Photos</span>
+            </button>
+          )}
         </div>
       </div>
 
       {/* Middle Card Body */}
       <div className="p-5 flex-1 flex flex-col">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <h3 className="font-serif text-xl font-bold text-[#1E1A18] leading-snug">
-              {project.name}
-            </h3>
-            <p className="mt-1 inline-flex items-start gap-1.5 text-xs text-[#5C544E] leading-relaxed">
-              <MapPin className="w-3.5 h-3.5 text-[#6B2D2B] shrink-0 mt-0.5" />
-              <span>{project.location}</span>
-            </p>
-          </div>
+        <div>
+          <h3 className="font-serif text-xl font-bold text-[#1E1A18] leading-snug">
+            {project.name}
+          </h3>
+          <p className="mt-1 inline-flex items-start gap-1.5 text-xs text-[#5C544E] leading-relaxed">
+            <MapPin className="w-3.5 h-3.5 text-[#6B2D2B] shrink-0 mt-0.5" />
+            <span>{project.location}</span>
+          </p>
         </div>
 
-        <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-2">
+        <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-3">
           {project.summary}
         </p>
 
@@ -98,19 +110,19 @@ export default function ProjectCard({
         <div className="mt-4 pt-3.5 border-t border-[#F0EAE0] grid grid-cols-2 gap-3 text-xs">
           <div>
             <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
-              Area / Scale
+              Building Type
             </span>
-            <span className="mt-0.5 block font-semibold text-[#1E1A18]">
-              {project.area}
+            <span className="mt-0.5 inline-flex items-center gap-1 font-semibold text-[#1E1A18]">
+              <Layers className="w-3 h-3 text-[#C4924A] shrink-0" />
+              {project.elevation}
             </span>
           </div>
           <div>
             <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
-              {project.category === 'Completed' ? 'Handover' : 'Target Possession'}
+              Current Stage
             </span>
-            <span className="mt-0.5 inline-flex items-center gap-1 font-semibold text-[#1E1A18]">
-              <Clock className="w-3 h-3 text-[#C4924A]" />
-              {project.possession}
+            <span className="mt-0.5 block font-semibold text-[#1E1A18]">
+              {project.stage}
             </span>
           </div>
         </div>
@@ -164,8 +176,8 @@ export default function ProjectCard({
               {project.category === 'Completed'
                 ? 'Enquire Now'
                 : project.category === 'Upcoming'
-                  ? 'Register CTA'
-                  : 'Book Visit'}
+                  ? 'Register Interest'
+                  : 'Book Site Visit'}
             </span>
           </button>
         </div>
