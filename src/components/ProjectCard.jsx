@@ -47,27 +47,28 @@ export default function ProjectCard({
           loading="lazy"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-black/65 via-transparent to-black/35 pointer-events-none"
+          className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/15 to-black/45 pointer-events-none"
           aria-hidden="true"
         />
 
-        {/* Top-Left Vertical Ribbon Banner */}
-        <div className="absolute top-0 left-4 right-28 flex items-start gap-2.5 pointer-events-none">
-          <div className="bg-white text-[#C4924A] px-2 pt-2.5 pb-3 rounded-b-md shadow-md shrink-0">
-            <Award className="w-4 h-4" />
+        {/* Aligned Top Bar: Location Ribbon + Status Pill */}
+        <div className="absolute top-0 inset-x-0 px-3.5 pt-3 pb-6 flex items-center justify-between gap-2.5 pointer-events-none">
+          <div className="flex items-center gap-2 min-w-0 flex-1">
+            <span className="w-7 h-7 rounded-md bg-white text-[#C4924A] flex items-center justify-center shadow-sm shrink-0">
+              <Award className="w-4 h-4" />
+            </span>
+            <span className="text-[11px] sm:text-xs font-semibold text-white truncate drop-shadow-sm">
+              {project.ribbonText}
+            </span>
           </div>
-          <p className="pt-2.5 text-[11px] sm:text-xs font-medium text-white leading-snug drop-shadow-sm line-clamp-2">
-            {project.ribbonText}
-          </p>
-        </div>
 
-        {/* Top-Right Status Category Pill */}
-        <span
-          className={`absolute top-3 right-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border shadow-xs ${badgeStyle.pill}`}
-        >
-          <span className={`w-1.5 h-1.5 rounded-full ${badgeStyle.dot}`} />
-          {project.category}
-        </span>
+          <span
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider border shadow-xs shrink-0 ${badgeStyle.pill}`}
+          >
+            <span className={`w-1.5 h-1.5 rounded-full ${badgeStyle.dot}`} />
+            {project.category}
+          </span>
+        </div>
 
         {/* Bottom Chips */}
         <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
@@ -92,7 +93,7 @@ export default function ProjectCard({
 
       {/* Middle Card Body */}
       <div className="p-5 flex-1 flex flex-col">
-        <div>
+        <div className="md:min-h-[76px]">
           <h3 className="font-serif text-xl font-bold text-[#1E1A18] leading-snug">
             {project.name}
           </h3>
@@ -102,34 +103,36 @@ export default function ProjectCard({
           </p>
         </div>
 
-        <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-3">
+        <p className="mt-3 text-sm text-[#574F49] leading-relaxed line-clamp-3 md:min-h-[68px]">
           {project.summary}
         </p>
 
         {/* Key Meta Grid */}
-        <div className="mt-4 pt-3.5 border-t border-[#F0EAE0] grid grid-cols-2 gap-3 text-xs">
-          <div>
-            <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
-              Building Type
-            </span>
-            <span className="mt-0.5 inline-flex items-center gap-1 font-semibold text-[#1E1A18]">
-              <Layers className="w-3 h-3 text-[#C4924A] shrink-0" />
-              {project.elevation}
-            </span>
+        <div className="mt-auto pt-4">
+          <div className="pt-3.5 border-t border-[#F0EAE0] grid grid-cols-2 gap-3 text-xs">
+            <div>
+              <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
+                Building Type
+              </span>
+              <span className="mt-0.5 inline-flex items-center gap-1 font-semibold text-[#1E1A18]">
+                <Layers className="w-3 h-3 text-[#C4924A] shrink-0" />
+                {project.elevation}
+              </span>
+            </div>
+            <div>
+              <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
+                Current Stage
+              </span>
+              <span className="mt-0.5 block font-semibold text-[#1E1A18]">
+                {project.stage}
+              </span>
+            </div>
           </div>
-          <div>
-            <span className="block text-[#8A8078] uppercase tracking-wider text-[10px] font-semibold">
-              Current Stage
-            </span>
-            <span className="mt-0.5 block font-semibold text-[#1E1A18]">
-              {project.stage}
-            </span>
-          </div>
-        </div>
 
-        <div className="mt-3 flex items-center justify-between text-xs pt-2">
-          <span className="font-semibold text-[#6B2D2B]">{project.price}</span>
-          <span className="text-[#6B625B] font-medium">{project.statusLabel}</span>
+          <div className="mt-3 flex items-center justify-between gap-2 text-xs pt-2">
+            <span className="font-semibold text-[#6B2D2B] truncate">{project.price}</span>
+            <span className="text-[#6B625B] font-medium shrink-0">{project.statusLabel}</span>
+          </div>
         </div>
       </div>
 

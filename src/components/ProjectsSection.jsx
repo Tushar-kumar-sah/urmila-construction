@@ -28,7 +28,7 @@ export default function ProjectsSection({
     <section id="projects" className="relative pt-14 sm:pt-18 pb-16 sm:pb-20 bg-[#F8F6F1]">
       {/* Top Mahogany Split Backdrop (Matches Purti Homes Featured Projects Band) */}
       <div
-        className="absolute top-0 inset-x-0 h-[440px] sm:h-[380px] lg:h-[340px] bg-[#6B2D2B] bg-chevron-lines-subtle pointer-events-none"
+        className="absolute top-0 inset-x-0 h-[500px] sm:h-[440px] lg:h-[430px] bg-[#6B2D2B] bg-chevron-lines-subtle pointer-events-none"
         aria-hidden="true"
       />
 
