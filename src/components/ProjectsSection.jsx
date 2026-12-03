@@ -43,9 +43,9 @@ export default function ProjectsSection({
             </p>
           </div>
 
-          {/* Category Filter Tabs */}
+          {/* Category Filter Tabs — single row on mobile & desktop */}
           <div
-            className="mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
+            className="mt-7 sm:mt-8 flex flex-nowrap items-center justify-center gap-1 sm:gap-3 py-1"
             role="tablist"
             aria-label="Filter projects by status"
           >
@@ -58,15 +58,18 @@ export default function ProjectsSection({
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => onSelectCategory(status)}
-                  className={`inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide transition-all cursor-pointer ${
+                  className={`inline-flex items-center gap-1 sm:gap-2 px-2 sm:px-5 py-1.5 sm:py-2.5 rounded-full text-[10.5px] sm:text-sm font-semibold tracking-tight sm:tracking-wide whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
                       ? 'bg-[#DFB678] text-[#1E1A18] shadow-md'
                       : 'bg-[#542120]/90 text-white border border-white/25 hover:bg-[#3D1716]'
                   }`}
                 >
-                  <span>{status === 'All' ? 'All Projects' : `${status} Projects`}</span>
+                  <span className="sm:hidden">{status}</span>
+                  <span className="hidden sm:inline">
+                    {status === 'All' ? 'All Projects' : `${status} Projects`}
+                  </span>
                   <span
-                    className={`px-2 py-0.5 rounded-full text-[11px] font-bold ${
+                    className={`px-1 sm:px-2 py-0.5 rounded-full text-[9.5px] sm:text-[11px] font-bold leading-none ${
                       isActive ? 'bg-[#1E1A18]/15 text-[#1E1A18]' : 'bg-black/25 text-[#F3DFC1]'
                     }`}
                   >

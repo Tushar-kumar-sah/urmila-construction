@@ -75,7 +75,7 @@ export default function HeroSection({ onExploreProjects, onBookSiteVisit }) {
             className="w-full h-[260px] sm:h-[390px] lg:h-[490px] object-cover object-center"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent"
+            className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent"
             aria-hidden="true"
           />
 
