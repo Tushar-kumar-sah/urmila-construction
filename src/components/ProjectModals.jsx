@@ -37,7 +37,11 @@ export function ProjectDetailModal({ project, onClose, onDirectMessage, onBookVi
 
   if (!project) return null;
 
-  const images = project.gallery?.length ? project.gallery : [project.image];
+  const images = project.gallery?.length
+    ? project.gallery
+    : project.image
+      ? [project.image]
+      : [];
   const currentImg = images[activeImageIdx] || project.image;
 
   return (
@@ -53,11 +57,19 @@ export function ProjectDetailModal({ project, onClose, onDirectMessage, onBookVi
         onClick={(e) => e.stopPropagation()}
       >
         <div className="relative h-72 sm:h-96 overflow-hidden bg-[#16110B]">
-          <img
-            src={currentImg}
-            alt={`${project.name} photo ${activeImageIdx + 1}`}
-            className="w-full h-full object-contain"
-          />
+          {currentImg ? (
+            <img
+              src={currentImg}
+              alt={`${project.name} photo ${activeImageIdx + 1}`}
+              className="w-full h-full object-contain"
+            />
+          ) : (
+            <div className="w-full h-full flex flex-col items-center justify-center text-white/75 px-6 text-center">
+              <Building2 className="w-10 h-10 text-[#DFB678] mb-2" />
+              <p className="font-serif text-xl font-semibold text-white">{project.name}</p>
+              <p className="text-xs mt-1 text-white/65">Elevation image awaiting upload</p>
+            </div>
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
           <button
@@ -318,11 +330,17 @@ export function DirectMessageModal({ project, onClose }) {
         {/* Top Brand Strip */}
         <div className="bg-[#6B2D2B] bg-chevron-lines-subtle text-white p-5 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <img
-              src={project.image}
-              alt={project.name}
-              className="w-12 h-12 rounded-lg object-cover border border-white/25 shrink-0"
-            />
+            {project.image ? (
+              <img
+                src={project.image}
+                alt={project.name}
+                className="w-12 h-12 rounded-lg object-cover border border-white/25 shrink-0"
+              />
+            ) : (
+              <div className="w-12 h-12 rounded-lg bg-white/10 border border-white/25 flex items-center justify-center shrink-0">
+                <Building2 className="w-5 h-5 text-[#DFB678]" />
+              </div>
+            )}
             <div>
               <p className="text-[11px] uppercase tracking-widest text-[#DFB678] font-bold">
                 Direct Message • {project.category}

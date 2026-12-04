@@ -98,7 +98,7 @@ export default function AboutSection({ onBookSiteVisit }) {
                 <div className="flex items-center gap-2">
                   <Building2 className="w-4 h-4 text-[#DFB678]" />
                   <h4 className="font-serif text-base font-semibold tracking-wide">
-                    Completed Projects Delivered in R.K. Pally, Sonarpur
+                    Completed Projects Delivered in Sonarpur
                   </h4>
                 </div>
                 <span className="text-[11px] uppercase tracking-wider text-[#DFB678] font-semibold">

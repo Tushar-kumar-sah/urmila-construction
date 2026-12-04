@@ -87,8 +87,8 @@ export default function Footer({ onNavigateSection, onOpenSiteVisit }) {
               {[
                 { label: 'About Us & Founder', id: 'about' },
                 { label: 'Ongoing (Missionpally)', id: 'projects', category: 'Ongoing' },
-                { label: 'Completed (R.K. Pally)', id: 'projects', category: 'Completed' },
-                { label: 'Upcoming (Khirishtala)', id: 'projects', category: 'Upcoming' },
+                { label: 'Completed (R.K. Pally & Baikunthpur)', id: 'projects', category: 'Completed' },
+                { label: 'Upcoming Projects', id: 'projects', category: 'Upcoming' },
                 { label: 'Quality & Consistency', id: 'quality' },
               ].map((link) => (
                 <button

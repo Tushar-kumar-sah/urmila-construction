@@ -9,6 +9,7 @@ import {
   Building2,
   Layers,
   Images,
+  ImagePlus,
 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
 
@@ -33,6 +34,59 @@ export default function ProjectCard({
   onDirectMessage,
   onBookVisit,
 }) {
+  // Elevation-only front view (e.g., Dasgupta Apartment):
+  // Shows ONLY the exact elevation picture and project title until clicked.
+  if (project.elevationOnly) {
+    return (
+      <article
+        onClick={() => onViewDetails(project)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            onViewDetails(project);
+          }
+        }}
+        tabIndex={0}
+        role="button"
+        aria-label={`View details for ${project.name}`}
+        className="w-full self-center bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 border border-[#E8E1D5] flex flex-col group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#6B2D2B]"
+      >
+        <div className="bg-[#FAF8F4] flex items-center justify-center overflow-hidden">
+          {project.image ? (
+            <img
+              src={project.image}
+              alt={`${project.name} front elevation`}
+              className="w-full h-auto block object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+          ) : (
+            <div className="p-8 min-h-[320px] text-center flex flex-col items-center justify-center gap-3 text-[#6B2D2B]">
+              <div className="w-14 h-14 rounded-full bg-[#6B2D2B]/10 flex items-center justify-center">
+                <ImagePlus className="w-7 h-7 text-[#6B2D2B]" />
+              </div>
+              <p className="font-serif text-lg font-semibold text-[#1E1A18]">
+                {project.name} Elevation
+              </p>
+              <p className="text-xs text-[#5C544E] max-w-[230px] leading-relaxed">
+                Upload your exact elevation photo in chat to display it here. Click card to preview details.
+              </p>
+            </div>
+          )}
+        </div>
+
+        <div className="px-4 sm:px-5 py-4 bg-white border-t border-[#EFEAE0] flex items-center justify-between gap-2">
+          <h3 className="font-serif text-lg sm:text-xl font-bold text-[#1E1A18] leading-snug">
+            {project.name}
+          </h3>
+          <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#6B2D2B] group-hover:text-[#C4924A] transition-colors shrink-0 whitespace-nowrap">
+            <span>View Details</span>
+            <ArrowUpRight className="w-3.5 h-3.5" />
+          </span>
+        </div>
+      </article>
+    );
+  }
+
   const badgeStyle = STATUS_BADGE_STYLES[project.category] || STATUS_BADGE_STYLES.Ongoing;
   const photoCount = project.gallery?.length || 1;
 

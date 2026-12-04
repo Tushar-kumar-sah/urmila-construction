@@ -9,7 +9,11 @@ import sunview2 from '../assets/images/sunview-2.jpg';
 import pramila1 from '../assets/images/pramila-1.jpg';
 import pramila2 from '../assets/images/pramila-2.jpg';
 import sandhyaMahesh from '../assets/images/sandhya-mahesh.jpg';
+import maaTaraFront from '../assets/images/maa-tara-front.jpg';
+import maaTaraSide from '../assets/images/maa-tara-side.jpg';
 import upcomingKhirishtala from '../assets/images/upcoming-khirishtala.jpg';
+import upcomingPowerhouse from '../assets/images/upcoming-powerhouse.jpg';
+import dasguptaElevation from '../assets/images/dasgupta-elevation.jpg';
 
 export const COMPANY_INFO = {
   name: 'Urmila Constructions',
@@ -153,6 +157,34 @@ export const PROJECTS = [
     ],
   },
   {
+    id: 'baikunthpur-maa-tara',
+    name: 'Maa Tara Apartment (Baikunthpur)',
+    category: 'Completed',
+    statusLabel: 'Completed • Delivered',
+    ribbonText: 'Baikunthpur • Delivered',
+    location: 'Baikunthpur, Sonarpur, Kolkata - 700 150',
+    price: 'Completed Project',
+    configurations: 'G + 3 Residential & Ground Retail',
+    elevation: 'G + 3 Elevation',
+    stage: 'Completed & Occupied',
+    image: maaTaraFront,
+    gallery: [maaTaraFront, maaTaraSide],
+    summary:
+      'Completed G+3 residential-cum-retail apartment (Maa Tara Apt.) constructed by Urmila Constructions at Baikunthpur, Sonarpur. Features covered ground stilt parking, street-facing retail shutters, and ventilated balconies.',
+    specifications: [
+      'Completed G + 3 residential-cum-commercial building at Baikunthpur',
+      'Cream and slate-blue exterior elevation with weather-resistant finish',
+      'Ground-floor retail shopfront bays alongside covered stilt car parking',
+      'Front and side balconies with steel safety railings and sunshades',
+    ],
+    amenities: [
+      'Baikunthpur Project',
+      'Covered Stilt Parking',
+      'Ground Retail Frontage',
+      'Occupied Residential Floors',
+    ],
+  },
+  {
     id: 'khirishtala-upcoming',
     name: 'Sonarpur Khirishtala Project',
     category: 'Upcoming',
@@ -180,6 +212,63 @@ export const PROJECTS = [
       'Early Registration Open',
     ],
   },
+  {
+    id: 'near-powerhouse-upcoming',
+    name: 'Near Powerhouse Project',
+    category: 'Upcoming',
+    statusLabel: 'Upcoming Project',
+    ribbonText: 'Near Powerhouse • Sonarpur',
+    location: 'Near Powerhouse, Sonarpur, Kolkata - 700 150',
+    price: 'Register for Updates',
+    configurations: 'Upcoming Residential Project',
+    elevation: 'Concept Visualization',
+    stage: 'Upcoming Development',
+    image: upcomingPowerhouse,
+    gallery: [upcomingPowerhouse],
+    summary:
+      'Upcoming residential apartment project near Powerhouse in Sonarpur. Register your interest or send a direct message to receive project launch updates, floor plan details, and booking schedules.',
+    specifications: [
+      'Well-connected residential plot near Powerhouse, Sonarpur',
+      'Planned multi-storied apartment elevation with covered stilt parking',
+      'Spacious balconies and natural cross-ventilation layout planning',
+      'Direct founder consultation open for early enquiries',
+    ],
+    amenities: [
+      'Near Powerhouse Landmark',
+      'Sonarpur Connectivity',
+      'Planned Stilt Parking',
+      'Early Registration Open',
+    ],
+  },
+  {
+    id: 'dasgupta-apartment-upcoming',
+    name: 'Dasgupta Apartment',
+    category: 'Upcoming',
+    elevationOnly: true,
+    statusLabel: 'Upcoming Project',
+    ribbonText: 'Upcoming Project',
+    location: 'Sonarpur, South 24 Parganas, Kolkata - 700 150',
+    price: 'Register for Updates',
+    configurations: 'G + 3 Residential & Ground Retail',
+    elevation: 'G + 3',
+    stage: 'Upcoming Development',
+    image: dasguptaElevation,
+    gallery: [dasguptaElevation],
+    summary:
+      'Upcoming G + 3 residential-cum-retail apartment project (Dasgupta Apartment) by Urmila Constructions, featuring three upper residential floors with glass-railed balconies above ground-floor shutter bays and gated residential access.',
+    specifications: [
+      'G + 3 residential-cum-retail building elevation',
+      'Three upper residential floors with glass balconies & framed windows',
+      'Ground-floor commercial shutter bays with separate gated residential entrance',
+      'Direct founder enquiry open for floor plans, pricing & launch updates',
+    ],
+    amenities: [
+      'G + 3 Elevation',
+      'Glass Balcony Frontage',
+      'Ground Retail Bays',
+      'Early Enquiry Open',
+    ],
+  },
 ];
 
 const ongoingCount = PROJECTS.filter((p) => p.category === 'Ongoing').length;
@@ -190,14 +279,14 @@ export const HERO_DATA = {
   headline:
     'Building Trusted Homes in Sonarpur with Quality & Consistency.',
   subcopy:
-    'From completed residences across R.K. Pally to active construction at Missionpally and upcoming developments at Khirishtala — crafted with personal accountability by Urmila Constructions.',
+    'From completed residences across R.K. Pally and Baikunthpur to active construction at Missionpally and upcoming projects at Khirishtala & Near Powerhouse — crafted by Urmila Constructions.',
   primaryCta: 'Explore Projects',
   secondaryCta: 'Book a Site Visit',
   bannerImage: heroBanner,
   stats: [
     { value: `${completedCount}`, label: 'Completed Apartments' },
     { value: `${ongoingCount}`, label: 'Ongoing Site' },
-    { value: `${upcomingCount}`, label: 'Upcoming Project' },
+    { value: `${upcomingCount}`, label: 'Upcoming Projects' },
   ],
 };
 
@@ -208,13 +297,13 @@ export const FOUNDER_DATA = {
   quote:
     'Every building carrying the Urmila Constructions name is built on one promise: Believe in Quality & Consistency — from the foundation concrete to the final handover.',
   bio:
-    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings already standing in R.K. Pally, active ongoing work in Missionpally, and a new project planned at Khirishtala opposite Sonarpur Municipality, every home reflects local trust and dependable execution.',
+    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings across R.K. Pally and Baikunthpur, active ongoing construction in Missionpally, and upcoming projects at Khirishtala, Near Powerhouse, and Dasgupta Apartment, every home reflects local trust and dependable execution.',
   experienceHighlights: [
     {
       metric: `${completedCount} Delivered`,
-      title: 'Completed Projects in R.K. Pally',
+      title: 'Completed Projects in Sonarpur',
       detail:
-        'Sunview Apartment (385, R.K. Pally), Pramila Apartment (252, R.K. Pally), and Sandhya - Mahesh Apartment (R.K. Pally) — built and occupied.',
+        'Sunview Apartment, Pramila Apartment, Sandhya - Mahesh Apartment (R.K. Pally) and Maa Tara Apartment (Baikunthpur) — built and occupied.',
     },
     {
       metric: 'Ongoing Site',
@@ -223,10 +312,10 @@ export const FOUNDER_DATA = {
         'Active G+4 residential construction with solid RCC column-beam structure and open site inspections for prospective buyers.',
     },
     {
-      metric: 'Upcoming',
-      title: 'Khirishtala, Opp. Municipality',
+      metric: `${upcomingCount} Upcoming`,
+      title: 'Khirishtala, Powerhouse & Dasgupta Apt.',
       detail:
-        'Upcoming project in prime Sonarpur Khirishtala opposite Sonarpur Municipality — early enquiries and site visits open.',
+        'Upcoming residential developments at Sonarpur Khirishtala, Near Powerhouse, and Dasgupta Apartment (G+3) — early enquiries open.',
     },
     {
       metric: 'Direct Access',
@@ -254,6 +343,12 @@ export const FOUNDER_DATA = {
       summary:
         'Completed G+4 mixed-use building pairing ground-level retail shops with three upper residential floors.',
     },
+    {
+      tag: 'Baikunthpur',
+      name: 'Maa Tara Apartment (Baikunthpur)',
+      summary:
+        'Completed G+3 residential-cum-retail apartment with ground-floor shop bays, covered stilt parking, and occupied homes.',
+    },
   ],
 };
 
@@ -263,9 +358,9 @@ export const QUALITY_PILLARS = [
     badge: 'QUALITY & CONSISTENCY',
     headline: 'Solid Structural Execution & Honest Local Presence.',
     description:
-      'Every project by Urmila Constructions — from completed apartments in R.K. Pally to active RCC work in Missionpally — is supervised directly by Sandeep Kanu to maintain consistent material standards and neighborhood reliability.',
+      'Every project by Urmila Constructions — from completed apartments in R.K. Pally & Baikunthpur to active RCC work in Missionpally — is supervised directly by Sandeep Kanu to maintain consistent material standards.',
     highlightStat: 'SONARPUR, KOLKATA - 700 150',
-    highlightSub: 'Missionpally • R.K. Pally • Khirishtala • H.C. Sarani',
+    highlightSub: 'R.K. Pally • Baikunthpur • Missionpally • Khirishtala • Powerhouse',
     image: qualityInterior,
   },
   {
@@ -273,7 +368,7 @@ export const QUALITY_PILLARS = [
     badge: 'OPEN SITE INSPECTIONS',
     headline: 'Inspect Our Ongoing & Completed Buildings in Person.',
     description:
-      'See our finished apartments at 385 & 252 R.K. Pally or tour the ongoing construction site opposite Sarada Vidyapith School in Missionpally before making your decision.',
+      'See our finished apartments at R.K. Pally and Baikunthpur or tour the ongoing construction site opposite Sarada Vidyapith School in Missionpally before making your decision.',
     highlightStat: '+91 87770 66045',
     highlightSub: 'Call or Message Sandeep Kanu Directly for Any Project',
     image: pramila1,
