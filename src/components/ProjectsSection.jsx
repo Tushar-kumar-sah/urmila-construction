@@ -6,8 +6,6 @@ export default function ProjectsSection({
   selectedCategory,
   onSelectCategory,
   onViewDetails,
-  onDirectMessage,
-  onBookVisit,
 }) {
   const counts = useMemo(() => {
     const map = { All: PROJECTS.length };
@@ -93,8 +91,6 @@ export default function ProjectsSection({
               <ProjectCard
                 project={project}
                 onViewDetails={onViewDetails}
-                onDirectMessage={onDirectMessage}
-                onBookVisit={onBookVisit}
               />
             </div>
           ))}

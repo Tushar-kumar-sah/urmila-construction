@@ -55,8 +55,6 @@ export default function App() {
           selectedCategory={selectedCategory}
           onSelectCategory={setSelectedCategory}
           onViewDetails={(project) => setSelectedProjectForDetails(project)}
-          onDirectMessage={(project) => setSelectedProjectForDM(project)}
-          onBookVisit={handleBookVisit}
         />
 
         <AboutSection onBookSiteVisit={handleBookVisit} />
