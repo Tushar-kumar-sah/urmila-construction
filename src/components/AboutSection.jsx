@@ -21,12 +21,12 @@ export default function AboutSection({ onBookSiteVisit }) {
           </p>
         </div>
 
-        {/* Main 2-Column Founder & Experience Split */}
-        <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        {/* Tier 1: Balanced 2-Column Founder Portrait & Story + Highlight Cards */}
+        <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
           {/* Left: Founder Portrait & Quote Card */}
-          <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden bg-[#F8F6F1] border border-[#E5DCCD] shadow-lg">
-              <div className="aspect-[4/4.6] overflow-hidden">
+          <div className="lg:col-span-5 flex">
+            <div className="w-full rounded-2xl overflow-hidden bg-[#F8F6F1] border border-[#E5DCCD] shadow-lg flex flex-col">
+              <div className="aspect-[4/4.2] overflow-hidden flex-1">
                 <img
                   src={FOUNDER_DATA.image}
                   alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.title}`}
@@ -35,7 +35,7 @@ export default function AboutSection({ onBookSiteVisit }) {
               </div>
 
               {/* Identity Strip */}
-              <div className="bg-[#6B2D2B] bg-chevron-lines-subtle text-white p-5 sm:p-6">
+              <div className="bg-[#6B2D2B] bg-chevron-lines-subtle text-white p-5 sm:p-6 mt-auto">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
                     <h3 className="font-serif text-2xl font-bold tracking-wide text-white">
@@ -58,8 +58,8 @@ export default function AboutSection({ onBookSiteVisit }) {
             </div>
           </div>
 
-          {/* Right: Story, Experience Cards & Delivered Projects Track Record */}
-          <div className="lg:col-span-7 space-y-8">
+          {/* Right: Story, 4 Experience Cards & Action Buttons (matches left column height) */}
+          <div className="lg:col-span-7 flex flex-col justify-between gap-6">
             <div>
               <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#6B2D2B]">
                 <MapPin className="w-3.5 h-3.5 text-[#C4924A]" />
@@ -92,43 +92,6 @@ export default function AboutSection({ onBookSiteVisit }) {
               ))}
             </div>
 
-            {/* Delivered Projects Track Record With Details */}
-            <div className="rounded-xl border border-[#E8E1D5] bg-white overflow-hidden shadow-xs">
-              <div className="bg-[#542120] text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
-                  <Building2 className="w-4 h-4 text-[#DFB678]" />
-                  <h4 className="font-serif text-base font-semibold tracking-wide">
-                    Completed Projects Delivered in Sonarpur
-                  </h4>
-                </div>
-                <span className="text-[11px] uppercase tracking-wider text-[#DFB678] font-semibold">
-                  Verified Portfolio
-                </span>
-              </div>
-
-              <div className="divide-y divide-[#EFEAE0]">
-                {FOUNDER_DATA.deliveredMilestones.map((milestone) => (
-                  <div
-                    key={milestone.name}
-                    className="p-4 sm:px-5 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-5 hover:bg-[#FAF8F4] transition-colors"
-                  >
-                    <span className="inline-flex items-center justify-center self-start sm:self-center px-2.5 py-1 rounded bg-[#F8F6F1] border border-[#E2D8C7] text-xs font-bold text-[#6B2D2B] shrink-0">
-                      {milestone.tag}
-                    </span>
-                    <div className="flex-1">
-                      <p className="text-sm font-bold text-[#1E1A18] flex items-center gap-1.5">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                        <span>{milestone.name}</span>
-                      </p>
-                      <p className="mt-0.5 text-xs text-[#5C544E] leading-relaxed">
-                        {milestone.summary}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             {/* Action Row */}
             <div className="flex flex-wrap items-center gap-4 pt-1">
               <button
@@ -148,6 +111,43 @@ export default function AboutSection({ onBookSiteVisit }) {
                 Speak with {FOUNDER_DATA.name}: {COMPANY_INFO.phoneDisplay}
               </a>
             </div>
+          </div>
+        </div>
+
+        {/* Tier 2: Full-Width Balanced 2x2 Completed Projects Track Record */}
+        <div className="mt-10 rounded-xl border border-[#E8E1D5] bg-white overflow-hidden shadow-xs">
+          <div className="bg-[#542120] text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Building2 className="w-4 h-4 text-[#DFB678]" />
+              <h4 className="font-serif text-base font-semibold tracking-wide">
+                Completed Projects Delivered in Sonarpur
+              </h4>
+            </div>
+            <span className="text-[11px] uppercase tracking-wider text-[#DFB678] font-semibold">
+              Verified Portfolio
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#EFEAE0]">
+            {FOUNDER_DATA.deliveredMilestones.map((milestone) => (
+              <div
+                key={milestone.name}
+                className="p-5 bg-white flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 hover:bg-[#FAF8F4] transition-colors"
+              >
+                <span className="inline-flex items-center justify-center self-start sm:self-center px-3 py-1 rounded bg-[#F8F6F1] border border-[#E2D8C7] text-xs font-bold text-[#6B2D2B] shrink-0 min-w-[105px]">
+                  {milestone.tag}
+                </span>
+                <div className="flex-1">
+                  <p className="text-sm font-bold text-[#1E1A18] flex items-center gap-1.5">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <span>{milestone.name}</span>
+                  </p>
+                  <p className="mt-1 text-xs text-[#5C544E] leading-relaxed">
+                    {milestone.summary}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
