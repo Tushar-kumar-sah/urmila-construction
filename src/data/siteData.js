@@ -11,7 +11,6 @@ import pramila2 from '../assets/images/pramila-2.jpg';
 import sandhyaMahesh from '../assets/images/sandhya-mahesh.jpg';
 import maaTaraFront from '../assets/images/maa-tara-front.jpg';
 import maaTaraSide from '../assets/images/maa-tara-side.jpg';
-import upcomingKhirishtala from '../assets/images/upcoming-khirishtala.jpg';
 import upcomingPowerhouse from '../assets/images/upcoming-powerhouse.jpg';
 import dasguptaElevation from '../assets/images/dasgupta-elevation.jpg';
 
@@ -185,34 +184,6 @@ export const PROJECTS = [
     ],
   },
   {
-    id: 'khirishtala-upcoming',
-    name: 'Sonarpur Khirishtala Project',
-    category: 'Upcoming',
-    statusLabel: 'Upcoming Project',
-    ribbonText: 'Opp. Sonarpur Municipality',
-    location: 'Sonarpur Khirishtala, Opp. Sonarpur Municipality, Kolkata - 700 150',
-    price: 'Register for Updates',
-    configurations: 'Upcoming Residential Project',
-    elevation: 'Concept Visualization',
-    stage: 'Upcoming Development',
-    image: upcomingKhirishtala,
-    gallery: [upcomingKhirishtala],
-    summary:
-      'Upcoming residential apartment project located at Sonarpur Khirishtala, directly opposite Sonarpur Municipality. Contact Urmila Constructions or send a direct message to receive launch updates, floor plans, and booking information.',
-    specifications: [
-      'Prime municipal road location at Sonarpur Khirishtala',
-      'Directly opposite Sonarpur Municipality landmark',
-      'Planned covered ground parking & balcony-equipped residences',
-      'Early enquiry & site-briefing registration now open',
-    ],
-    amenities: [
-      'Opp. Sonarpur Municipality',
-      'Central Khirishtala Connectivity',
-      'Planned Covered Parking',
-      'Early Registration Open',
-    ],
-  },
-  {
     id: 'near-powerhouse-upcoming',
     name: 'Near Powerhouse Project',
     category: 'Upcoming',
@@ -279,7 +250,7 @@ export const HERO_DATA = {
   headline:
     'Building Trusted Homes in Sonarpur with Quality & Consistency.',
   subcopy:
-    'From completed residences across R.K. Pally and Baikunthpur to active construction at Missionpally and upcoming projects at Khirishtala & Near Powerhouse — crafted by Urmila Constructions.',
+    'From completed residences across R.K. Pally and Baikunthpur to active construction at Missionpally and upcoming projects at Near Powerhouse & Dasgupta Apartment — crafted by Urmila Constructions.',
   primaryCta: 'Explore Projects',
   secondaryCta: 'Book a Site Visit',
   bannerImage: heroBanner,
@@ -297,7 +268,7 @@ export const FOUNDER_DATA = {
   quote:
     'Every building carrying the Urmila Constructions name is built on one promise: Believe in Quality & Consistency — from the foundation concrete to the final handover.',
   bio:
-    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings across R.K. Pally and Baikunthpur, active ongoing construction in Missionpally, and upcoming projects at Khirishtala, Near Powerhouse, and Dasgupta Apartment, every home reflects local trust and dependable execution.',
+    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings across R.K. Pally and Baikunthpur, active ongoing construction in Missionpally, and upcoming projects near Powerhouse and Dasgupta Apartment, every home reflects local trust and dependable execution.',
   experienceHighlights: [
     {
       metric: `${completedCount} Delivered`,
@@ -313,9 +284,9 @@ export const FOUNDER_DATA = {
     },
     {
       metric: `${upcomingCount} Upcoming`,
-      title: 'Khirishtala, Powerhouse & Dasgupta Apt.',
+      title: 'Near Powerhouse & Dasgupta Apt.',
       detail:
-        'Upcoming residential developments at Sonarpur Khirishtala, Near Powerhouse, and Dasgupta Apartment (G+3) — early enquiries open.',
+        'Upcoming residential developments at Near Powerhouse (G+4) and Dasgupta Apartment (G+3) — early enquiries open.',
     },
     {
       metric: 'Direct Access',
@@ -360,7 +331,7 @@ export const QUALITY_PILLARS = [
     description:
       'Every project by Urmila Constructions — from completed apartments in R.K. Pally & Baikunthpur to active RCC work in Missionpally — is supervised directly by Sandeep Kanu to maintain consistent material standards.',
     highlightStat: 'SONARPUR, KOLKATA - 700 150',
-    highlightSub: 'R.K. Pally • Baikunthpur • Missionpally • Khirishtala • Powerhouse',
+    highlightSub: 'R.K. Pally • Baikunthpur • Missionpally • Near Powerhouse',
     image: qualityInterior,
   },
   {

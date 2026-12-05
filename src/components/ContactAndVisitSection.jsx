@@ -245,7 +245,7 @@ export default function ContactAndVisitSection({
                   H.C. Sarani, Sonarpur • Pin 700 150
                 </p>
                 <p className="mt-0.5 text-xs text-[#5C544E]">
-                  Accessible to Missionpally, R.K. Pally &amp; Sonarpur Khirishtala
+                  Accessible to Missionpally, R.K. Pally, Baikunthpur &amp; Powerhouse
                 </p>
               </div>
               <a

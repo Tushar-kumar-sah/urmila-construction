@@ -83,7 +83,7 @@ export default function HeroSection({ onExploreProjects, onBookSiteVisit }) {
             <div className="text-white">
               <p className="flex items-start gap-1.5 text-[11px] sm:text-xs uppercase tracking-widest text-[#DFB678] font-semibold leading-relaxed">
                 <MapPin className="w-3.5 h-3.5 shrink-0 mt-0.5" />
-                <span>Sonarpur • Missionpally • R.K. Pally • Khirishtala — Kolkata 700 150</span>
+                <span>Sonarpur • Missionpally • R.K. Pally • Baikunthpur — Kolkata 700 150</span>
               </p>
               <p className="mt-1.5 font-serif text-lg sm:text-2xl font-medium leading-snug">
                 Ongoing, Completed &amp; Upcoming Projects in Sonarpur

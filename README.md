@@ -13,7 +13,6 @@ Official showcase and enquiry website for **Urmila Constructions**, founded by *
   - Sandhya - Mahesh Apartment — *R.K. Pally, Sonarpur, Kolkata - 700 150*
   - Maa Tara Apartment (Baikunthpur) — *Baikunthpur, Sonarpur, Kolkata - 700 150*
 - **Upcoming**:
-  - Sonarpur Khirishtala Project — *Sonarpur Khirishtala, Opp. Sonarpur Municipality, Kolkata - 700 150*
   - Near Powerhouse Project — *Near Powerhouse, Sonarpur, Kolkata - 700 150*
   - Dasgupta Apartment — *Elevation-only front showcase; click elevation photo for G + 3 and project details*
 

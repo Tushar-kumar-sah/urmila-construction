@@ -204,7 +204,7 @@ export default function Navbar({ onNavigateSection, onOpenSiteVisit }) {
                   { label: 'ABOUT US & FOUNDER', href: '#about', sub: 'Sandeep Kanu • Portfolio & Track Record' },
                   { label: 'ONGOING PROJECTS', href: '#projects', category: 'Ongoing', sub: 'Missionpally, Opp. Sarada Vidyapith School' },
                   { label: 'COMPLETED PROJECTS', href: '#projects', category: 'Completed', sub: 'Sunview, Pramila, Sandhya-Mahesh & Maa Tara' },
-                  { label: 'UPCOMING PROJECTS', href: '#projects', category: 'Upcoming', sub: 'Khirishtala, Near Powerhouse & Dasgupta Apt.' },
+                  { label: 'UPCOMING PROJECTS', href: '#projects', category: 'Upcoming', sub: 'Near Powerhouse & Dasgupta Apartment' },
                   { label: 'QUALITY & CONSISTENCY', href: '#quality', sub: 'Believe in Quality & Consistency' },
                   { label: 'BOOK A SITE VISIT', href: '#site-visit', sub: 'Schedule Your Site Inspection' },
                   { label: 'CONTACT OFFICE', href: '#contact', sub: 'H.C. Sarani, Sonarpur, Kolkata 700 150' },
