@@ -26,11 +26,11 @@ export default function AboutSection({ onBookSiteVisit }) {
           {/* Left: Founder Portrait & Quote Card */}
           <div className="lg:col-span-5 flex">
             <div className="w-full rounded-2xl overflow-hidden bg-[#F8F6F1] border border-[#E5DCCD] shadow-lg flex flex-col">
-              <div className="aspect-[4/4.3] bg-[#141821] overflow-hidden flex-1 flex items-center justify-center">
+              <div className="aspect-[4/4.3] bg-[#FAF8F4] overflow-hidden flex-1">
                 <img
                   src={FOUNDER_DATA.image}
                   alt={`${FOUNDER_DATA.name} — ${FOUNDER_DATA.title}`}
-                  className="w-full h-full object-contain"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
 
