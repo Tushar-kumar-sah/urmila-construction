@@ -72,20 +72,20 @@ export default function HeroSection({ onExploreProjects, onBookSiteVisit }) {
           <img
             src={HERO_DATA.bannerImage}
             alt="Urmila Constructions modern boutique residential project in Sonarpur, Kolkata"
-            className="w-full h-[260px] sm:h-[390px] lg:h-[490px] object-cover object-center"
+            className="w-full h-[215px] sm:h-[390px] lg:h-[490px] object-cover object-center"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent"
+            className="hidden sm:block absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent pointer-events-none"
             aria-hidden="true"
           />
 
-          <div className="absolute bottom-0 inset-x-0 p-4 sm:p-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <div className="max-sm:bg-[#542120] max-sm:bg-chevron-lines-subtle sm:absolute sm:bottom-0 sm:inset-x-0 p-5 sm:p-8 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
             <div className="text-white">
-              <p className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-[#DFB678] font-semibold">
-                <MapPin className="w-3.5 h-3.5" />
-                Sonarpur • Missionpally • R.K. Pally • Khirishtala — Kolkata 700 150
+              <p className="flex items-start gap-1.5 text-[11px] sm:text-xs uppercase tracking-widest text-[#DFB678] font-semibold leading-relaxed">
+                <MapPin className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+                <span>Sonarpur • Missionpally • R.K. Pally • Khirishtala — Kolkata 700 150</span>
               </p>
-              <p className="mt-1 font-serif text-lg sm:text-2xl font-medium">
+              <p className="mt-1.5 font-serif text-lg sm:text-2xl font-medium leading-snug">
                 Ongoing, Completed &amp; Upcoming Projects in Sonarpur
               </p>
             </div>
