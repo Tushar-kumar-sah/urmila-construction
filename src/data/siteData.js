@@ -70,6 +70,34 @@ export const PROJECTS = [
     ],
   },
   {
+    id: 'dasgupta-apartment-ongoing',
+    name: 'Dasgupta Apartment',
+    category: 'Ongoing',
+    statusLabel: 'Under Construction',
+    ribbonText: 'Ongoing Project',
+    location: 'Sonarpur, South 24 Parganas, Kolkata - 700 150',
+    price: 'Enquire for Availability',
+    configurations: 'G + 3 Residential & Ground Retail',
+    elevation: 'G + 3',
+    stage: 'Ongoing Construction',
+    image: dasguptaElevation,
+    gallery: [dasguptaElevation],
+    summary:
+      'Ongoing G + 3 residential-cum-retail apartment project (Dasgupta Apartment) by Urmila Constructions, featuring three upper residential floors with glass-railed balconies above ground-floor shutter bays and gated residential access.',
+    specifications: [
+      'G + 3 residential-cum-retail building elevation',
+      'Three upper residential floors with glass balconies & framed windows',
+      'Ground-floor commercial shutter bays with separate gated residential entrance',
+      'Direct founder enquiry open for floor plans, pricing & site visits',
+    ],
+    amenities: [
+      'G + 3 Elevation',
+      'Glass Balcony Frontage',
+      'Ground Retail Bays',
+      'Direct Builder Enquiry',
+    ],
+  },
+  {
     id: 'sunview-apartment',
     name: 'Sunview Apartment',
     category: 'Completed',
@@ -211,35 +239,6 @@ export const PROJECTS = [
       'Early Registration Open',
     ],
   },
-  {
-    id: 'dasgupta-apartment-upcoming',
-    name: 'Dasgupta Apartment',
-    category: 'Upcoming',
-    elevationOnly: true,
-    statusLabel: 'Upcoming Project',
-    ribbonText: 'Upcoming Project',
-    location: 'Sonarpur, South 24 Parganas, Kolkata - 700 150',
-    price: 'Register for Updates',
-    configurations: 'G + 3 Residential & Ground Retail',
-    elevation: 'G + 3',
-    stage: 'Upcoming Development',
-    image: dasguptaElevation,
-    gallery: [dasguptaElevation],
-    summary:
-      'Upcoming G + 3 residential-cum-retail apartment project (Dasgupta Apartment) by Urmila Constructions, featuring three upper residential floors with glass-railed balconies above ground-floor shutter bays and gated residential access.',
-    specifications: [
-      'G + 3 residential-cum-retail building elevation',
-      'Three upper residential floors with glass balconies & framed windows',
-      'Ground-floor commercial shutter bays with separate gated residential entrance',
-      'Direct founder enquiry open for floor plans, pricing & launch updates',
-    ],
-    amenities: [
-      'G + 3 Elevation',
-      'Glass Balcony Frontage',
-      'Ground Retail Bays',
-      'Early Enquiry Open',
-    ],
-  },
 ];
 
 const ongoingCount = PROJECTS.filter((p) => p.category === 'Ongoing').length;
@@ -250,14 +249,14 @@ export const HERO_DATA = {
   headline:
     'Building Trusted Homes in Sonarpur with Quality & Consistency.',
   subcopy:
-    'From completed residences across R.K. Pally and Baikunthpur to active construction at Missionpally and upcoming projects at Near Powerhouse & Dasgupta Apartment — crafted by Urmila Constructions.',
+    'From completed residences across R.K. Pally and Baikunthpur to ongoing projects at Missionpally & Dasgupta Apartment and upcoming developments near Powerhouse — crafted by Urmila Constructions.',
   primaryCta: 'Explore Projects',
   secondaryCta: 'Book a Site Visit',
   bannerImage: heroBanner,
   stats: [
     { value: `${completedCount}`, label: 'Completed Apartments' },
-    { value: `${ongoingCount}`, label: 'Ongoing Site' },
-    { value: `${upcomingCount}`, label: 'Upcoming Projects' },
+    { value: `${ongoingCount}`, label: 'Ongoing Sites' },
+    { value: `${upcomingCount}`, label: 'Upcoming Project' },
   ],
 };
 
@@ -268,7 +267,7 @@ export const FOUNDER_DATA = {
   quote:
     'Every building carrying the Urmila Constructions name is built on one promise: Believe in Quality & Consistency — from the foundation concrete to the final handover.',
   bio:
-    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings across R.K. Pally and Baikunthpur, active ongoing construction in Missionpally, and upcoming projects near Powerhouse and Dasgupta Apartment, every home reflects local trust and dependable execution.',
+    'Based at Sonarpur, H.C. Sarani, South 24 Parganas, Kolkata - 700 150, Sandeep Kanu leads Urmila Constructions with direct, hands-on oversight across every site. With completed residential and mixed-use buildings across R.K. Pally and Baikunthpur, ongoing projects at Missionpally and Dasgupta Apartment, and an upcoming development near Powerhouse, every home reflects local trust and dependable execution.',
   experienceHighlights: [
     {
       metric: `${completedCount} Delivered`,
@@ -277,16 +276,16 @@ export const FOUNDER_DATA = {
         'Sunview Apartment, Pramila Apartment, Sandhya - Mahesh Apartment (R.K. Pally) and Maa Tara Apartment (Baikunthpur) — built and occupied.',
     },
     {
-      metric: 'Ongoing Site',
-      title: 'Missionpally, Opp. Sarada Vidyapith',
+      metric: `${ongoingCount} Ongoing`,
+      title: 'Missionpally & Dasgupta Apartment',
       detail:
-        'Active G+4 residential construction with solid RCC column-beam structure and open site inspections for prospective buyers.',
+        'Active G+4 residential construction opposite Sarada Vidyapith School in Missionpally and ongoing G+3 Dasgupta Apartment.',
     },
     {
       metric: `${upcomingCount} Upcoming`,
-      title: 'Near Powerhouse & Dasgupta Apt.',
+      title: 'Near Powerhouse, Sonarpur',
       detail:
-        'Upcoming residential developments at Near Powerhouse (G+4) and Dasgupta Apartment (G+3) — early enquiries open.',
+        'Upcoming G+4 residential-cum-retail development near Powerhouse, Sonarpur — early enquiries open.',
     },
     {
       metric: 'Direct Access',

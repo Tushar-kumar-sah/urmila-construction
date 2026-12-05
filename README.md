@@ -6,7 +6,9 @@ Official showcase and enquiry website for **Urmila Constructions**, founded by *
 
 ## Projects Featured
 
-- **Ongoing**: Missionpally Project — *Missionpally, Opp. Sarada Vidyapith School, Sonarpur, Kolkata - 700 150*
+- **Ongoing**:
+  - Missionpally Project — *Missionpally, Opp. Sarada Vidyapith School, Sonarpur, Kolkata - 700 150*
+  - Dasgupta Apartment — *G + 3 Residential & Ground Retail*
 - **Completed**:
   - Sunview Apartment — *385, R.K. Pally, Sonarpur, Kolkata - 700 150*
   - Pramila Apartment — *252, R.K. Pally, Sonarpur, Kolkata - 700 150*
@@ -14,7 +16,6 @@ Official showcase and enquiry website for **Urmila Constructions**, founded by *
   - Maa Tara Apartment (Baikunthpur) — *Baikunthpur, Sonarpur, Kolkata - 700 150*
 - **Upcoming**:
   - Near Powerhouse Project — *Near Powerhouse, Sonarpur, Kolkata - 700 150*
-  - Dasgupta Apartment — *Elevation-only front showcase; click elevation photo for G + 3 and project details*
 
 ## Local Development
 
