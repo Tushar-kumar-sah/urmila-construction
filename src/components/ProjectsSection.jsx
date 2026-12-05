@@ -35,9 +35,9 @@ export default function ProjectsSection({
               Our Projects
             </h2>
             <p className="mt-3 text-sm sm:text-base text-[#F5EFE6]/90 leading-relaxed">
-              Explore our <strong className="font-semibold text-white">Ongoing</strong> site at Missionpally,{' '}
+              Explore our <strong className="font-semibold text-white">Ongoing</strong> projects at Missionpally &amp; Dasgupta Apartment,{' '}
               <strong className="font-semibold text-white">Completed</strong> apartments at R.K. Pally &amp; Baikunthpur, and{' '}
-              <strong className="font-semibold text-white">Upcoming</strong> projects across Sonarpur.
+              <strong className="font-semibold text-white">Upcoming</strong> project near Powerhouse.
             </p>
           </div>
 
